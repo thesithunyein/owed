@@ -1,224 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-11-28T14:38:02.000Z",
-  "clock": 1795876682,
+  "generatedAt": "2026-11-28T23:00:45.000Z",
+  "clock": 1795906845,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 498,
     "total": 939,
-    "becameOutOfDate": 18,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "AGNCx",
     "issuer": "xstocks",
-    "daysAgo": 0.5472453703703704,
+    "daysAgo": 0.8963541666666667,
     "stored": 1.026205685089323,
     "effective": 1.036516842690699,
     "gapPct": 1.0047846889952083
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsycyYwi9Kekp26jyGg3x5Fo1JDRr3XnTJmVaf5CRUb",
-      "symbol": "AGNCx",
-      "issuer": "xstocks",
-      "stored": 1.026205685089323,
-      "effective": 1.036516842690699,
-      "gapPct": 1.0047846889952083,
-      "daysStale": 0.5472453703703704,
-      "message": "AGNCx: most apps show 1.0262x and the blockchain uses 1.0365x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsKWMeTN8wmhrkoWKy6tXAj6476Guj8zonzQu7jivqP",
-      "symbol": "DOWx",
-      "issuer": "xstocks",
-      "stored": 1.008030154048,
-      "effective": 1.0162078821184586,
-      "gapPct": 0.8112582781000022,
-      "daysStale": 0.5472453703703704,
-      "message": "DOWx: most apps show 1.008x and the blockchain uses 1.0162x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsLdXScusw7mCSATbp7bWKfyBR1RVWEEayKgRcmJ8dZ",
-      "symbol": "BAMx",
-      "issuer": "xstocks",
-      "stored": 1.0072309094397545,
-      "effective": 1.0143182908623667,
-      "gapPct": 0.7036501120239125,
-      "daysStale": 0.5472453703703704,
-      "message": "BAMx: most apps show 1.0072x and the blockchain uses 1.0143x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsyMphR2LaL2YBiorsZYFhdN96xKTSi64L3pmiAHLc3",
-      "symbol": "Ox",
-      "issuer": "xstocks",
-      "stored": 1.0128354209529062,
-      "effective": 1.0160458297079176,
-      "gapPct": 0.3169724012999975,
-      "daysStale": 0.5472453703703704,
-      "message": "Ox: most apps show 1.0128x and the blockchain uses 1.016x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs1eyZcwrzzYW3hDjfpm7PiJrC9RyFszsHpqfTeUTCE",
-      "symbol": "NOCx",
-      "issuer": "xstocks",
-      "stored": 1.003169162527,
-      "effective": 1.0062583382304782,
-      "gapPct": 0.30794165319998346,
-      "daysStale": 0.5472453703703704,
-      "message": "NOCx: most apps show 1.0032x and the blockchain uses 1.0063x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs1kbMkmahb44LPLLdjscSYZ4c2HUu4WNfgk8P7ndQf",
-      "symbol": "ALLx",
-      "issuer": "xstocks",
-      "stored": 1.002901220355,
-      "effective": 1.0056834790708722,
-      "gapPct": 0.2774210120999987,
-      "daysStale": 0.5472453703703704,
-      "message": "ALLx: most apps show 1.0029x and the blockchain uses 1.0057x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsMQfkLnhK1ERGibdgGDHFaSHB8ETDtMiC5TtVZKMAv",
-      "symbol": "FDSx",
-      "issuer": "xstocks",
-      "stored": 1.002628001812415,
-      "effective": 1.0051476042433127,
-      "gapPct": 0.2512998266897659,
-      "daysStale": 0.5472453703703704,
-      "message": "FDSx: most apps show 1.0026x and the blockchain uses 1.0051x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsCz2AUyFUuadE9zxfs7ywkbMvaQNeVTeNBK15L43Qc",
-      "symbol": "HUBBx",
-      "issuer": "xstocks",
-      "stored": 1.002162467911,
-      "effective": 1.0046193257390816,
-      "gapPct": 0.24515564160001446,
-      "daysStale": 0.5472453703703704,
-      "message": "HUBBx: most apps show 1.0022x and the blockchain uses 1.0046x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsTisPuTVM8VVHagEyeGR7CBt6TUD93AEhptETHWMsd",
-      "symbol": "ELx",
-      "issuer": "xstocks",
-      "stored": 1.002369668246,
-      "effective": 1.0045619604148024,
-      "gapPct": 0.21871094450001127,
-      "daysStale": 0.5472453703703704,
-      "message": "ELx: most apps show 1.0024x and the blockchain uses 1.0046x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XskJzVZDKvqm999PGat2ifznPVmmDXn4Zi1LZ7Y5CVr",
-      "symbol": "CSXx",
-      "issuer": "xstocks",
-      "stored": 1.001911076443,
-      "effective": 1.0038220784959317,
-      "gapPct": 0.19073569480001495,
-      "daysStale": 0.5472453703703704,
-      "message": "CSXx: most apps show 1.0019x and the blockchain uses 1.0038x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsXG3ytqNM8wMwxbZnbZjY3wFua4nU58ZR6Lwr5wSDp",
-      "symbol": "DOVx",
-      "issuer": "xstocks",
-      "stored": 1.001849708073,
-      "effective": 1.0036290419586442,
-      "gapPct": 0.17760487139999448,
-      "daysStale": 0.5472453703703704,
-      "message": "DOVx: most apps show 1.0018x and the blockchain uses 1.0036x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xspg7dCVnegasgemg56htgBWpemdffjvY9joWyNvJww",
-      "symbol": "ULSx",
-      "issuer": "xstocks",
-      "stored": 1.001015,
-      "effective": 1.0023197774817003,
-      "gapPct": 0.1303454475407806,
-      "daysStale": 0.5472453703703704,
-      "message": "ULSx: most apps show 1.001x and the blockchain uses 1.0023x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xst5zttaWoyT8Td5jNhxwVQ1ku4bSRv8EVJe3SHoGdc",
-      "symbol": "CDEx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0010971786833855,
-      "gapPct": 0.10971786833855468,
-      "daysStale": 0.5472453703703704,
-      "message": "CDEx: most apps show 1x and the blockchain uses 1.0011x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XskkJXTNFU8cFstbYCAtxTa18tLkuRFe1AWHQhiBLy7",
-      "symbol": "CRx",
-      "issuer": "xstocks",
-      "stored": 1.0008623188405796,
-      "effective": 1.0016846992673567,
-      "gapPct": 0.08216718836311365,
-      "daysStale": 0.5472453703703704,
-      "message": "CRx: most apps show 1.0009x and the blockchain uses 1.0017x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsccgtwEgwSxTh553v8iVLxNUrbHJfdnaJUjxgZfr48",
-      "symbol": "FCNCAx",
-      "issuer": "xstocks",
-      "stored": 1.00066998774,
-      "effective": 1.0013951109193622,
-      "gapPct": 0.07246376809999511,
-      "daysStale": 0.5472453703703704,
-      "message": "FCNCAx: most apps show 1.0007x and the blockchain uses 1.0014x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
-      "symbol": "SATAx",
-      "issuer": "xstocks",
-      "stored": 1.0734400596718534,
-      "effective": 1.074025784574072,
-      "gapPct": 0.054565217399993315,
-      "daysStale": 0.5472453703703704,
-      "message": "SATAx: most apps show 1.0734x and the blockchain uses 1.074x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsqUtYxpP7o3b2yupu7WZ2bi9u68W7VHQTFNR36mz96",
-      "symbol": "Qx",
-      "issuer": "xstocks",
-      "stored": 1.000465657742,
-      "effective": 1.0009703971734287,
-      "gapPct": 0.050450450500028055,
-      "daysStale": 0.5472453703703704,
-      "message": "Qx: most apps show 1.0005x and the blockchain uses 1.001x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-      "symbol": "STRCx",
-      "issuer": "xstocks",
-      "stored": 1.1080327808443446,
-      "effective": 1.1084809235258264,
-      "gapPct": 0.04044489379999572,
-      "daysStale": 0.5472453703703704,
-      "message": "STRCx: most apps show 1.108x and the blockchain uses 1.1085x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-11-28T14:38:02.000Z",
