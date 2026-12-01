@@ -1,26 +1,125 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-11-30T17:33:16.000Z",
-  "clock": 1796059996,
+  "generatedAt": "2026-12-01T07:58:30.000Z",
+  "clock": 1796111910,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 498,
     "total": 939,
-    "becameOutOfDate": 0,
-    "activationImminent": 0
+    "becameOutOfDate": 2,
+    "activationImminent": 2
   },
-  "nextActivation": null,
+  "nextActivation": {
+    "symbol": "SGOVx",
+    "stored": 1.0170111502394308,
+    "next": 1.0192952213582327,
+    "activatesAt": 1796126400,
+    "secondsUntil": 14490
+  },
   "mostRecent": {
-    "symbol": "JAAAx",
+    "symbol": "NKEx",
     "issuer": "xstocks",
-    "daysAgo": 0.3356018518518519,
-    "stored": 1.0168891167098852,
-    "effective": 1.0198276133064919,
-    "gapPct": 0.28896922469914266
+    "daysAgo": 0.26979166666666665,
+    "stored": 1.007347670251,
+    "effective": 1.01531868710705,
+    "gapPct": 0.7912875654999985
   },
-  "events": [],
+  "events": [
+    {
+      "kind": "became-stale",
+      "mint": "XsJB61YjcXkEf114fDGMMnWhhFf8a1x12Z6hARUUeAM",
+      "symbol": "EXPDx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.002847100176,
+      "gapPct": 0.28471001759999837,
+      "daysStale": 0.26979166666666665,
+      "message": "EXPDx: most apps show 1x and the blockchain uses 1.0028x."
+    },
+    {
+      "kind": "became-stale",
+      "mint": "XsMJnAApxALiWrwPBkAqm2FebHRmMLQVyjv9xVckzyk",
+      "symbol": "BSYx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.0013374731311202,
+      "gapPct": 0.13374731311202037,
+      "daysStale": 0.26979166666666665,
+      "message": "BSYx: most apps show 1x and the blockchain uses 1.0013x."
+    },
+    {
+      "kind": "activation-imminent",
+      "mint": "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN",
+      "symbol": "SGOVx",
+      "issuer": "xstocks",
+      "stored": 1.0170111502394308,
+      "effective": 1.0192952213582327,
+      "activatesAt": 1796126400,
+      "secondsUntil": 14490,
+      "message": "SGOVx: a stock split takes effect in 4h. Apps showing 1.017x today will be wrong from that moment, when the blockchain moves to 1.0193x."
+    },
+    {
+      "kind": "activation-imminent",
+      "mint": "XsCAXu7xTaZMG9b9KJhNWYapuvNjxPuE4SysZq8uvMq",
+      "symbol": "JPSTx",
+      "issuer": "xstocks",
+      "stored": 1.0144299387594244,
+      "effective": 1.0170259581119652,
+      "activatesAt": 1796126400,
+      "secondsUntil": 14490,
+      "message": "JPSTx: a stock split takes effect in 4h. Apps showing 1.0144x today will be wrong from that moment, when the blockchain moves to 1.017x."
+    }
+  ],
   "history": [
+    {
+      "at": "2026-12-01T07:58:30.000Z",
+      "kind": "became-stale",
+      "symbol": "EXPDx",
+      "mint": "XsJB61YjcXkEf114fDGMMnWhhFf8a1x12Z6hARUUeAM",
+      "stored": 1,
+      "effective": 1.002847100176,
+      "gapPct": 0.28471001759999837,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "EXPDx: most apps show 1x and the blockchain uses 1.0028x."
+    },
+    {
+      "at": "2026-12-01T07:58:30.000Z",
+      "kind": "became-stale",
+      "symbol": "BSYx",
+      "mint": "XsMJnAApxALiWrwPBkAqm2FebHRmMLQVyjv9xVckzyk",
+      "stored": 1,
+      "effective": 1.0013374731311202,
+      "gapPct": 0.13374731311202037,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "BSYx: most apps show 1x and the blockchain uses 1.0013x."
+    },
+    {
+      "at": "2026-12-01T07:58:30.000Z",
+      "kind": "activation-imminent",
+      "symbol": "SGOVx",
+      "mint": "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN",
+      "stored": 1.0170111502394308,
+      "effective": 1.0192952213582327,
+      "gapPct": null,
+      "activatesAt": 1796126400,
+      "secondsUntil": 14490,
+      "message": "SGOVx: a stock split takes effect in 4h. Apps showing 1.017x today will be wrong from that moment, when the blockchain moves to 1.0193x."
+    },
+    {
+      "at": "2026-12-01T07:58:30.000Z",
+      "kind": "activation-imminent",
+      "symbol": "JPSTx",
+      "mint": "XsCAXu7xTaZMG9b9KJhNWYapuvNjxPuE4SysZq8uvMq",
+      "stored": 1.0144299387594244,
+      "effective": 1.0170259581119652,
+      "gapPct": null,
+      "activatesAt": 1796126400,
+      "secondsUntil": 14490,
+      "message": "JPSTx: a stock split takes effect in 4h. Apps showing 1.0144x today will be wrong from that moment, when the blockchain moves to 1.017x."
+    },
     {
       "at": "2026-11-28T14:38:02.000Z",
       "kind": "became-stale",
@@ -212,54 +311,6 @@
       "activatesAt": null,
       "secondsUntil": null,
       "message": "SATAx: most apps show 1.0734x and the blockchain uses 1.074x."
-    },
-    {
-      "at": "2026-11-28T14:38:02.000Z",
-      "kind": "became-stale",
-      "symbol": "Qx",
-      "mint": "XsqUtYxpP7o3b2yupu7WZ2bi9u68W7VHQTFNR36mz96",
-      "stored": 1.000465657742,
-      "effective": 1.0009703971734287,
-      "gapPct": 0.050450450500028055,
-      "activatesAt": null,
-      "secondsUntil": null,
-      "message": "Qx: most apps show 1.0005x and the blockchain uses 1.001x."
-    },
-    {
-      "at": "2026-11-28T14:38:02.000Z",
-      "kind": "became-stale",
-      "symbol": "STRCx",
-      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-      "stored": 1.1080327808443446,
-      "effective": 1.1084809235258264,
-      "gapPct": 0.04044489379999572,
-      "activatesAt": null,
-      "secondsUntil": null,
-      "message": "STRCx: most apps show 1.108x and the blockchain uses 1.1085x."
-    },
-    {
-      "at": "2026-11-28T00:44:44.000Z",
-      "kind": "activation-imminent",
-      "symbol": "FDSx",
-      "mint": "XsMQfkLnhK1ERGibdgGDHFaSHB8ETDtMiC5TtVZKMAv",
-      "stored": 1.002628001812415,
-      "effective": 1.0051476042433127,
-      "gapPct": null,
-      "activatesAt": 1795829400,
-      "secondsUntil": 2716,
-      "message": "FDSx: a stock split takes effect in 1h. Apps showing 1.0026x today will be wrong from that moment, when the blockchain moves to 1.0051x."
-    },
-    {
-      "at": "2026-11-28T00:44:44.000Z",
-      "kind": "activation-imminent",
-      "symbol": "CRx",
-      "mint": "XskkJXTNFU8cFstbYCAtxTa18tLkuRFe1AWHQhiBLy7",
-      "stored": 1.0008623188405796,
-      "effective": 1.0016846992673567,
-      "gapPct": null,
-      "activatesAt": 1795829400,
-      "secondsUntil": 2716,
-      "message": "CRx: a stock split takes effect in 1h. Apps showing 1.0009x today will be wrong from that moment, when the blockchain moves to 1.0017x."
     }
   ]
 }
