@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-01T07:58:30.329Z",
+ "fetchedAt": "2026-12-02T09:35:25.532Z",
  "source": "https://hermes.pyth.network/v2/price_feeds (open, no key)",
- "catalogueSize": 1999,
+ "catalogueSize": 2007,
  "note": "Which official Pyth feed describes each mint. Feed existence and market hours are Pyth metadata; no price is stored here, because prices require a Bearer key. See keeper/data/pyth-divergence.json for the priced lane.",
  "coverage": {
   "xstocks": {
@@ -53,12 +53,13 @@
    ]
   },
   "prestocks": {
-   "total": 14,
+   "total": 15,
    "xstockFeed": 0,
    "equityFeed": 1,
    "redemptionRate": 0,
    "unresolved": [
     "ANTHROPIC",
+    "SPACEX",
     "ANDURIL",
     "CRUSOE",
     "DATABRICKS",
@@ -11785,6 +11786,15 @@
    "symbol": "ANTHROPIC",
    "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
    "base": "ANTHROPIC",
+   "xstock": null,
+   "equity": null,
+   "redemptionRate": null
+  },
+  {
+   "issuer": "prestocks",
+   "symbol": "SPACEX",
+   "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+   "base": "SPACEX",
    "xstock": null,
    "equity": null,
    "redemptionRate": null

@@ -1,14 +1,14 @@
 {
- "scannedAt": "2026-12-01T07:58:28.000Z",
+ "scannedAt": "2026-12-02T09:35:23.000Z",
  "rpc": "https://api.mainnet-beta.solana.com",
- "totalOfficial": 14,
- "totalRead": 14,
+ "totalOfficial": 15,
+ "totalRead": 15,
  "failed": 0,
  "stats": {
-  "readerTrap": 3,
+  "readerTrap": 4,
   "pending": 0,
-  "pausable": 14,
-  "permanentDelegate": 14,
+  "pausable": 15,
+  "permanentDelegate": 15,
   "paused": 0
  },
  "results": [
@@ -17,13 +17,13 @@
    "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
    "meta": {
     "name": "Anthropic PreStocks",
-    "markPrice": 69.40299999999999,
-    "tokenPrice": 73.08080136578175,
-    "issuerSupply": 51961.40506491,
+    "markPrice": 72.884,
+    "tokenPrice": 76.130010223205,
+    "issuerSupply": 50154.51657634,
     "externalUrl": "https://www.prestocks.com/anthropic"
    },
    "decimals": 9,
-   "supply": "5196140506491",
+   "supply": "5015451657634",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -45,17 +45,49 @@
    }
   },
   {
+   "symbol": "SPACEX",
+   "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
+   "meta": {
+    "name": "SpaceX PreStocks",
+    "markPrice": 109.85799999999999,
+    "tokenPrice": 114.17461948992246,
+    "issuerSupply": 36632.07189497,
+    "externalUrl": "https://www.prestocks.com/spacex"
+   },
+   "decimals": 9,
+   "supply": "7326414378994",
+   "scaledState": {
+    "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+    "multiplier": "1",
+    "newMultiplier": "5",
+    "newMultiplierEffectiveTimestamp": 1781065800
+   },
+   "security": {
+    "permanentDelegate": {
+     "delegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc"
+    },
+    "pausable": {
+     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+     "paused": false
+    },
+    "transferHook": {
+     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
+     "programId": null
+    }
+   }
+  },
+  {
    "symbol": "ANDURIL",
    "mint": "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB",
    "meta": {
     "name": "Anduril PreStocks",
-    "markPrice": 132.85196541,
-    "tokenPrice": 132.2776972853444,
-    "issuerSupply": 11054.794758519,
+    "markPrice": 131.85647584,
+    "tokenPrice": 132.1080587999441,
+    "issuerSupply": 11054.792673082,
     "externalUrl": "https://www.prestocks.com/anduril"
    },
    "decimals": 9,
-   "supply": "11054794758519",
+   "supply": "11054792673082",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -81,9 +113,9 @@
    "mint": "PrefHVWKEPEPjWTb2PtLoTuhyXXA8sfPqM4pXeCcb9v",
    "meta": {
     "name": "Crusoe PreStocks",
-    "markPrice": 206.16554246,
-    "tokenPrice": 199.51508760327366,
-    "issuerSupply": null,
+    "markPrice": 204.460195,
+    "tokenPrice": 202.55833788539002,
+    "issuerSupply": 1424.999823289,
     "externalUrl": "https://www.prestocks.com/crusoe"
    },
    "decimals": 9,
@@ -113,8 +145,8 @@
    "mint": "PreDc2cmtrna6MC8z6pYMoQJbbJGAuimCK3AxQ81ZpQ",
    "meta": {
     "name": "Databricks PreStocks",
-    "markPrice": 290.13042599,
-    "tokenPrice": 279.29679036179044,
+    "markPrice": 289.97523654,
+    "tokenPrice": 279.75628948035,
     "issuerSupply": 950,
     "externalUrl": "https://www.prestocks.com/databricks"
    },
@@ -145,9 +177,9 @@
    "mint": "Preyed6v4a4aEdqssFTHqVWmTKgrWG8Yi33KSztpJU1",
    "meta": {
     "name": "ElevenLabs PreStocks",
-    "markPrice": 118.02914505,
+    "markPrice": 116.61880653,
     "tokenPrice": null,
-    "issuerSupply": null,
+    "issuerSupply": 800,
     "externalUrl": "https://www.prestocks.com/elevenlabs"
    },
    "decimals": 9,
@@ -177,9 +209,9 @@
    "mint": "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd",
    "meta": {
     "name": "Figure AI PreStocks",
-    "markPrice": 171.82139632,
-    "tokenPrice": 157.0513120963143,
-    "issuerSupply": null,
+    "markPrice": 170.47395583,
+    "tokenPrice": 156.99137284556906,
+    "issuerSupply": 3012.592632498,
     "externalUrl": "https://www.prestocks.com/figureai"
    },
    "decimals": 9,
@@ -209,13 +241,13 @@
    "mint": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
    "meta": {
     "name": "Higgsfield PreStocks",
-    "markPrice": 603.44651878,
-    "tokenPrice": 563.8497648485343,
-    "issuerSupply": 719.98828077,
+    "markPrice": 609.46217695,
+    "tokenPrice": 577.7438998269139,
+    "issuerSupply": 719.973614702,
     "externalUrl": "https://www.prestocks.com/higgsfield"
    },
    "decimals": 9,
-   "supply": "719988280770",
+   "supply": "719973614702",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -241,13 +273,13 @@
    "mint": "PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua",
    "meta": {
     "name": "Kalshi PreStocks",
-    "markPrice": 968.58131385,
-    "tokenPrice": 880.3341648143124,
-    "issuerSupply": null,
+    "markPrice": 957.90716003,
+    "tokenPrice": 890.4190073169577,
+    "issuerSupply": 904.827815969,
     "externalUrl": "https://www.prestocks.com/kalshi"
    },
    "decimals": 9,
-   "supply": "904827821049",
+   "supply": "904827815969",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -273,13 +305,13 @@
    "mint": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S",
    "meta": {
     "name": "Neuralink PreStocks",
-    "markPrice": 368.53207513,
-    "tokenPrice": 399.79301634556373,
-    "issuerSupply": 2294.60323786,
+    "markPrice": 371.33220877,
+    "tokenPrice": 406.3664330810193,
+    "issuerSupply": null,
     "externalUrl": "https://www.prestocks.com/neuralink"
    },
    "decimals": 9,
-   "supply": "2294603237860",
+   "supply": "2294596649846",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -305,13 +337,13 @@
    "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
    "meta": {
     "name": "OpenAI PreStocks",
-    "markPrice": 884.4935450736733,
-    "tokenPrice": 815.6143751599907,
+    "markPrice": 899.4337667238374,
+    "tokenPrice": 872.9369497035165,
     "issuerSupply": null,
     "externalUrl": "https://www.prestocks.com/openai"
    },
    "decimals": 9,
-   "supply": "1584067612269",
+   "supply": "1384066542580",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -337,9 +369,9 @@
    "mint": "Pre9atBqkocK1QngFy7Q7zvyQictEFpXdLi6bZ2qnYy",
    "meta": {
     "name": "Oura PreStocks",
-    "markPrice": 32.692569225,
-    "tokenPrice": 30.117750926396365,
-    "issuerSupply": 2999.566326094,
+    "markPrice": 32.537627775,
+    "tokenPrice": 30.285150324803237,
+    "issuerSupply": null,
     "externalUrl": "https://www.prestocks.com/oura"
    },
    "decimals": 9,
@@ -369,13 +401,13 @@
    "mint": "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP",
    "meta": {
     "name": "Polymarket PreStocks",
-    "markPrice": 134.43683047,
-    "tokenPrice": 112.5298922943864,
+    "markPrice": 130.4757981,
+    "tokenPrice": 111.51273420776123,
     "issuerSupply": null,
     "externalUrl": "https://www.prestocks.com/polymarket"
    },
    "decimals": 9,
-   "supply": "4814690629281",
+   "supply": "4814687295958",
    "scaledState": {
     "authority": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
     "multiplier": "1",
@@ -401,8 +433,8 @@
    "mint": "Pre5Ygpr1i66wM2Jgx22KSXfqG1nzbu6MidxjWkDWht",
    "meta": {
     "name": "Ramp PreStocks",
-    "markPrice": 187.31601092,
-    "tokenPrice": 176.283100646098,
+    "markPrice": 186.20156796,
+    "tokenPrice": 176.5734879766467,
     "issuerSupply": null,
     "externalUrl": "https://www.prestocks.com/ramp"
    },
@@ -433,9 +465,9 @@
    "mint": "PreZb5ymo1x6fUf3pgXQWd3oBNWYDwmTa6PJ17dQqng",
    "meta": {
     "name": "Zipline PreStocks",
-    "markPrice": 132.33034149,
+    "markPrice": 131.57139939,
     "tokenPrice": null,
-    "issuerSupply": 2380,
+    "issuerSupply": null,
     "externalUrl": "https://www.prestocks.com/zipline"
    },
    "decimals": 9,
@@ -463,5 +495,5 @@
  ],
  "issuer": "prestocks",
  "listSource": "https://prestocks.com/api/prestocks",
- "listFetchedAt": "2026-12-01T07:58:28.101Z"
+ "listFetchedAt": "2026-12-02T09:35:23.237Z"
 }

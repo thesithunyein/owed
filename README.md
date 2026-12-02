@@ -41,10 +41,10 @@
 </p>
 
 <!-- owed:stats:start -->
-> **495 of 925 official xStocks carry a stored multiplier field that is not the
+> **499 of 925 official xStocks carry a stored multiplier field that is not the
 > value the Token-2022 runtime applies**
-> (classified at 2026-12-01 07:58 UTC); 7 are off by 100% or more, and 2 by a full 10x.
-> The same defect is live on a second issuer: **3 of 14 PreStocks mints**,
+> (classified at 2026-12-02 09:35 UTC); 7 are off by 100% or more, and 2 by a full 10x.
+> The same defect is live on a second issuer: **4 of 15 PreStocks mints**,
 > which are tokenized pre-IPO equity rather than public equity. Same Token-2022 extension,
 > same classifier, different issuer - so this is a property of how the assets are issued,
 > not one vendor's mistake.
@@ -175,21 +175,21 @@ second one is what makes the finding systemic rather than a single vendor's bug:
 |---|---|
 <!-- owed:table:start -->
 | Official xStocks Solana mints scanned | **925** |
-| **Reader traps** (activation passed, stored field no longer what applies) | **495** |
+| **Reader traps** (activation passed, stored field no longer what applies) | **499** |
 | … off by **10x** (10-for-1 splits) | **2** (`PPLTx`, `NFLXx`) |
 | … off by **≥100%** | **7** |
-| … off by **≥1%** | **49** |
-| … off by **≥0.5%** | **159** |
-| Median magnitude of the gap | **0.34%** |
-| Median time since the stored field diverged | **42 days** |
-| Longest divergence | **418 days** (`GMEx`) |
+| … off by **≥1%** | **50** |
+| … off by **≥0.5%** | **161** |
+| Median magnitude of the gap | **0.35%** |
+| Median time since the stored field diverged | **36 days** |
+| Longest divergence | **419 days** (`GMEx`) |
 | Mints with a **permanent delegate** (issuer can move anyone's tokens) | **925 / 925** |
 | Mints with a **pause authority** (issuer can freeze all transfers) | **925 / 925** |
 | Currently paused | 0 |
-| **PreStocks mints scanned** (tokenized pre-IPO equity) | **14** |
-| … of those, carrying the same stale multiplier field | **3** (`ANTHROPIC`, `OURA`, `OPENAI`) |
+| **PreStocks mints scanned** (tokenized pre-IPO equity) | **15** |
+| … of those, carrying the same stale multiplier field | **4** (`ANTHROPIC`, `SPACEX`, `OURA`, `OPENAI`) |
 | … largest PreStocks gap | **900%** |
-| PreStocks mints with a **permanent delegate** | **14 / 14** |
+| PreStocks mints with a **permanent delegate** | **15 / 15** |
 <!-- owed:table:end -->
 
 Most gaps are small - and saying so is the point. `AAPLx` (`XsbEhL…zJp`) has
