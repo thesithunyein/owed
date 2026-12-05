@@ -1,8 +1,8 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-04T19:58:01.000Z",
-  "clock": 1796414281,
+  "generatedAt": "2026-12-05T04:52:34.000Z",
+  "clock": 1796446354,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 513,
@@ -12,12 +12,12 @@
   },
   "nextActivation": null,
   "mostRecent": {
-    "symbol": "SITCx",
+    "symbol": "UNHx",
     "issuer": "xstocks",
-    "daysAgo": 0.7694560185185185,
-    "stored": 1,
-    "effective": 1.022431583669807,
-    "gapPct": 2.243158366980702
+    "daysAgo": 0.1406712962962963,
+    "stored": 1.0273478685368111,
+    "effective": 1.0319547078856,
+    "gapPct": 0.4484205875999958
   },
   "events": [],
   "history": [
