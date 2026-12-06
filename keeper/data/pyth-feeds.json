@@ -1,7 +1,7 @@
 {
- "fetchedAt": "2026-12-06T14:45:45.881Z",
+ "fetchedAt": "2026-12-06T23:41:12.828Z",
  "source": "https://hermes.pyth.network/v2/price_feeds (open, no key)",
- "catalogueSize": 2015,
+ "catalogueSize": 2014,
  "note": "Which official Pyth feed describes each mint. Feed existence and market hours are Pyth metadata; no price is stored here, because prices require a Bearer key. See keeper/data/pyth-divergence.json for the priced lane.",
  "coverage": {
   "xstocks": {
