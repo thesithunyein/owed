@@ -5,7 +5,7 @@
   "xstocks",
   "prestocks"
  ],
- "checkedAt": "2026-12-08T17:18:10.000Z",
+ "checkedAt": "2026-12-09T02:57:11.000Z",
  "rule": "basisPct = (issuerQuoteMid / pythPrice - 1) * 100, where issuerQuoteMid is (bid + ask) / 2 from the issuer's own list (xStocks quotes in cents, divided by 100; PreStocks quotes in dollars) and pythPrice is the latest value of the Pyth feed named in xstock.feedId, read from its push-oracle account on Solana.",
  "tolerancePct": 1,
  "referenceOnly": "equity and redemptionRate feed ids are published as reference. Only the xstock comparison (same asset, two sources) becomes a basis percentage.",
@@ -81,8 +81,8 @@
    ]
   }
  },
- "catalogueSize": 2045,
- "catalogueFetchedAt": "2026-12-08T17:18:10.058Z",
+ "catalogueSize": 2044,
+ "catalogueFetchedAt": "2026-12-09T02:57:11.628Z",
  "sources": {
   "onchain": "push-oracle accounts via getMultipleAccounts, keyless",
   "hermes": "not configured (no PYTH_API_KEY)"
@@ -8773,7 +8773,7 @@
     "symbol": "Equity.US.RKLB/USD",
     "price": 127.85544999999999,
     "publishTime": 1779214452,
-    "ageSec": 17535838
+    "ageSec": 17570580
    },
    "redemptionRate": null
   },
@@ -11963,7 +11963,7 @@
     "symbol": "Equity.US.VRTX/USD",
     "price": 439.65011999999996,
     "publishTime": 1779214452,
-    "ageSec": 17535838
+    "ageSec": 17570580
    },
    "redemptionRate": null
   },
@@ -12592,7 +12592,7 @@
     "symbol": "Crypto.SPCXX/USD",
     "price": 149.665,
     "publishTime": 1790882784,
-    "ageSec": 5867506,
+    "ageSec": 5902248,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -12603,7 +12603,7 @@
     "symbol": "Equity.US.SPCX/USD",
     "price": 148.96499999999997,
     "publishTime": 1790576624,
-    "ageSec": 6173666
+    "ageSec": 6208408
    },
    "redemptionRate": {
     "feedId": "3bd917356e64e4eb1355adefd2caf09cf0716bbdb58012907bdcad63ab21064e",
@@ -12645,7 +12645,7 @@
     "symbol": "Equity.US.VOO/USD",
     "price": 683.20853,
     "publishTime": 1783021487,
-    "ageSec": 13728803
+    "ageSec": 13763545
    },
    "redemptionRate": null
   },
@@ -12885,7 +12885,7 @@
     "symbol": "Equity.US.HIMS/USD",
     "price": 22.61115,
     "publishTime": 1779214452,
-    "ageSec": 17535838
+    "ageSec": 17570580
    },
    "redemptionRate": null
   },
@@ -13411,7 +13411,7 @@
     "symbol": "Equity.US.SNDK/USD",
     "price": 1757.7899999999997,
     "publishTime": 1783358271,
-    "ageSec": 13392019
+    "ageSec": 13426761
    },
    "redemptionRate": null
   },
@@ -13583,7 +13583,7 @@
     "symbol": "Equity.US.MU/USD",
     "price": 1058.7894,
     "publishTime": 1790576624,
-    "ageSec": 6173666
+    "ageSec": 6208408
    },
    "redemptionRate": null
   },
@@ -13617,9 +13617,9 @@
    "equity": {
     "feedId": "67e031d1723e5c89e4a826d80b2f3b41a91b05ef6122d523b8829a02e0f563aa",
     "symbol": "Equity.US.GLXY/USD",
-    "price": 9.649999999999999,
-    "publishTime": 1796750252,
-    "ageSec": 38
+    "price": 10.1,
+    "publishTime": 1796777964,
+    "ageSec": 7068
    },
    "redemptionRate": null
   },
@@ -13691,7 +13691,7 @@
     "symbol": "Equity.US.TMO/USD",
     "price": 472.72238999999996,
     "publishTime": 1778090334,
-    "ageSec": 18659956
+    "ageSec": 18694698
    },
    "redemptionRate": null
   },
@@ -13709,7 +13709,7 @@
     "symbol": "Equity.US.IWM/USD",
     "price": 295.10008,
     "publishTime": 1783020135,
-    "ageSec": 13730155
+    "ageSec": 13764897
    },
    "redemptionRate": null
   },
@@ -13763,7 +13763,7 @@
     "symbol": "Equity.US.GME/USD",
     "price": 18.645,
     "publishTime": 1786737621,
-    "ageSec": 10012669
+    "ageSec": 10047411
    },
    "redemptionRate": null
   },
@@ -13853,7 +13853,7 @@
     "symbol": "Equity.US.DHR/USD",
     "price": 174.37508,
     "publishTime": 1778090345,
-    "ageSec": 18659945
+    "ageSec": 18694687
    },
    "redemptionRate": null
   },
@@ -13925,7 +13925,7 @@
     "symbol": "Equity.US.CRWD/USD",
     "price": 629.1327699999999,
     "publishTime": 1779201318,
-    "ageSec": 17548972
+    "ageSec": 17583714
    },
    "redemptionRate": null
   },
@@ -14123,7 +14123,7 @@
     "symbol": "Equity.US.PEP/USD",
     "price": 140.80499999999998,
     "publishTime": 1786737620,
-    "ageSec": 10012670
+    "ageSec": 10047412
    },
    "redemptionRate": null
   },
@@ -14213,7 +14213,7 @@
     "symbol": "Equity.US.LLY/USD",
     "price": 991.0108499999999,
     "publishTime": 1778090320,
-    "ageSec": 18659970
+    "ageSec": 18694712
    },
    "redemptionRate": null
   },
@@ -14231,7 +14231,7 @@
     "symbol": "Equity.US.KO/USD",
     "price": 87.69505,
     "publishTime": 1786737617,
-    "ageSec": 10012673
+    "ageSec": 10047415
    },
    "redemptionRate": null
   },
@@ -14267,7 +14267,7 @@
     "symbol": "Equity.US.UNH/USD",
     "price": 392.83698,
     "publishTime": 1779214452,
-    "ageSec": 17535838
+    "ageSec": 17570580
    },
    "redemptionRate": null
   },
@@ -14285,7 +14285,7 @@
     "symbol": "Equity.US.XOM/USD",
     "price": 160.01998999999998,
     "publishTime": 1786737619,
-    "ageSec": 10012671
+    "ageSec": 10047413
    },
    "redemptionRate": null
   },
@@ -14320,7 +14320,7 @@
     "symbol": "Crypto.NFLXX/USD",
     "price": 77.98365991,
     "publishTime": 1789215509,
-    "ageSec": 7534781,
+    "ageSec": 7569523,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14355,7 +14355,7 @@
     "symbol": "Equity.US.AVGO/USD",
     "price": 406.74501,
     "publishTime": 1779201318,
-    "ageSec": 17548972
+    "ageSec": 17583714
    },
    "redemptionRate": null
   },
@@ -14373,7 +14373,7 @@
     "symbol": "Equity.US.NVO/USD",
     "price": 45.926309999999994,
     "publishTime": 1778090329,
-    "ageSec": 18659961
+    "ageSec": 18694703
    },
    "redemptionRate": null
   },
@@ -14402,7 +14402,7 @@
     "symbol": "Crypto.MCDX/USD",
     "price": 258.95483569,
     "publishTime": 1789215418,
-    "ageSec": 7534872,
+    "ageSec": 7569614,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14413,7 +14413,7 @@
     "symbol": "Equity.US.MCD/USD",
     "price": 272.83326999999997,
     "publishTime": 1786737620,
-    "ageSec": 10012670
+    "ageSec": 10047412
    },
    "redemptionRate": {
     "feedId": "9da35621c6b18f310a83e9ac6cefa12d72208612b444acf68ba706416dcb47a8",
@@ -14437,7 +14437,7 @@
     "symbol": "Equity.US.PLTR/USD",
     "price": 129.32245999999998,
     "publishTime": 1783022418,
-    "ageSec": 13727872
+    "ageSec": 13762614
    },
    "redemptionRate": null
   },
@@ -14465,7 +14465,7 @@
     "symbol": "Equity.US.STRC/USD",
     "price": 94.76763999999999,
     "publishTime": 1786737617,
-    "ageSec": 10012673
+    "ageSec": 10047415
    },
    "redemptionRate": {
     "feedId": "a8b410b2a5f5f49a9da69a1e3a99d9c71ca6807d08cc4a6711f8fc6dd7d06202",
@@ -14572,7 +14572,7 @@
     "symbol": "Crypto.COINX/USD",
     "price": 176.18741655,
     "publishTime": 1789215509,
-    "ageSec": 7534781,
+    "ageSec": 7569523,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14583,7 +14583,7 @@
     "symbol": "Equity.US.COIN/USD",
     "price": 148.445,
     "publishTime": 1786737621,
-    "ageSec": 10012669
+    "ageSec": 10047411
    },
    "redemptionRate": {
     "feedId": "b663e208031820ed2ea373346501ceb897f230623439482f0e2a13150af08549",
@@ -14624,7 +14624,7 @@
     "symbol": "Crypto.GOOGLX/USD",
     "price": 340.88923806,
     "publishTime": 1792232052,
-    "ageSec": 4518238,
+    "ageSec": 4552980,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14635,7 +14635,7 @@
     "symbol": "Equity.US.GOOGL/USD",
     "price": 346.006,
     "publishTime": 1786737620,
-    "ageSec": 10012670
+    "ageSec": 10047412
    },
    "redemptionRate": {
     "feedId": "d54f066daee8cfbee2ecbefc8faa351c7c38b2c2a7cd8b704af20875974e3c68",
@@ -14658,7 +14658,7 @@
     "symbol": "Crypto.AAPLX/USD",
     "price": 359.32790398000003,
     "publishTime": 1794788610,
-    "ageSec": 1961680,
+    "ageSec": 1996422,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14669,7 +14669,7 @@
     "symbol": "Equity.US.AAPL/USD",
     "price": 305.91999999999996,
     "publishTime": 1786737619,
-    "ageSec": 10012671
+    "ageSec": 10047413
    },
    "redemptionRate": {
     "feedId": "25babb83691a056fd65f879bfd7197eabd840aae741f69c87ccb31e204a979b2",
@@ -14692,7 +14692,7 @@
     "symbol": "Crypto.MSTRX/USD",
     "price": 122.70138999,
     "publishTime": 1794388366,
-    "ageSec": 2361924,
+    "ageSec": 2396666,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14703,7 +14703,7 @@
     "symbol": "Equity.US.MSTR/USD",
     "price": 93.04496999999999,
     "publishTime": 1786737621,
-    "ageSec": 10012669
+    "ageSec": 10047411
    },
    "redemptionRate": {
     "feedId": "342df7ea9b8db28630933d55d0c9c1119525eb5be58d499ecc4e88faf061083a",
@@ -14726,7 +14726,7 @@
     "symbol": "Crypto.MSFTX/USD",
     "price": 494.20749499,
     "publishTime": 1789215509,
-    "ageSec": 7534781,
+    "ageSec": 7569523,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14737,7 +14737,7 @@
     "symbol": "Equity.US.MSFT/USD",
     "price": 495.17691999999994,
     "publishTime": 1786737620,
-    "ageSec": 10012670
+    "ageSec": 10047412
    },
    "redemptionRate": {
     "feedId": "fbc60d2549711c0fc72da0c9f6971170d4592c2fbd1e9780dc52464316225acc",
@@ -14814,7 +14814,7 @@
     "symbol": "Crypto.HOODX/USD",
     "price": 112.30519393,
     "publishTime": 1789215509,
-    "ageSec": 7534781,
+    "ageSec": 7569523,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14825,7 +14825,7 @@
     "symbol": "Equity.US.HOOD/USD",
     "price": 95.53625,
     "publishTime": 1786737620,
-    "ageSec": 10012670
+    "ageSec": 10047412
    },
    "redemptionRate": {
     "feedId": "d88c382daa11f3a377796bc3f9318e7fbffd69c5bbceb5e58548670a7ad23e7f",
@@ -14848,7 +14848,7 @@
     "symbol": "Crypto.METAX/USD",
     "price": 709.79058659,
     "publishTime": 1792231935,
-    "ageSec": 4518355,
+    "ageSec": 4553097,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14859,7 +14859,7 @@
     "symbol": "Equity.US.META/USD",
     "price": 589.78572,
     "publishTime": 1786737620,
-    "ageSec": 10012670
+    "ageSec": 10047412
    },
    "redemptionRate": {
     "feedId": "dfeda47e0d3ed1db00062c9ae8b82f5d0d9699f772e7fee1bfd4e9b1dd168574",
@@ -14882,7 +14882,7 @@
     "symbol": "Crypto.GLDX/USD",
     "price": 398.6280297,
     "publishTime": 1789215509,
-    "ageSec": 7534781,
+    "ageSec": 7569523,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14893,7 +14893,7 @@
     "symbol": "Equity.US.GLD/USD",
     "price": 405.46419,
     "publishTime": 1786996199,
-    "ageSec": 9754091
+    "ageSec": 9788833
    },
    "redemptionRate": null
   },
@@ -14910,7 +14910,7 @@
     "symbol": "Crypto.QQQX/USD",
     "price": 713.68309144,
     "publishTime": 1792231968,
-    "ageSec": 4518322,
+    "ageSec": 4553064,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14921,7 +14921,7 @@
     "symbol": "Equity.US.QQQ/USD",
     "price": 714.8199999999999,
     "publishTime": 1789171199,
-    "ageSec": 7579091
+    "ageSec": 7613833
    },
    "redemptionRate": {
     "feedId": "5fe0ad9fd9bd888bbdfb609dbe8a6233248fa3dee25755f986f473c43938c7ca",
@@ -14944,7 +14944,7 @@
     "symbol": "Crypto.CRCLX/USD",
     "price": 65.64347293,
     "publishTime": 1794388357,
-    "ageSec": 2361933,
+    "ageSec": 2396675,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14955,7 +14955,7 @@
     "symbol": "Equity.US.CRCL/USD",
     "price": 88.77502,
     "publishTime": 1787759686,
-    "ageSec": 8990604
+    "ageSec": 9025346
    },
    "redemptionRate": {
     "feedId": "381f301f3aabddfa8605be298e704bf7c40738a5f7aeb07dd0b023f993ce7638",
@@ -14978,7 +14978,7 @@
     "symbol": "Crypto.AMZNX/USD",
     "price": 249.88,
     "publishTime": 1792232062,
-    "ageSec": 4518228,
+    "ageSec": 4552970,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -14989,7 +14989,7 @@
     "symbol": "Equity.US.AMZN/USD",
     "price": 261.21763,
     "publishTime": 1787254500,
-    "ageSec": 9495790
+    "ageSec": 9530532
    },
    "redemptionRate": {
     "feedId": "0ed9040c3fcdadf6ab2f1815f6b252e4c1ca5fd55108390f4acd52a7efac13dd",
@@ -15012,7 +15012,7 @@
     "symbol": "Crypto.SPYX/USD",
     "price": 755.70848675,
     "publishTime": 1794388350,
-    "ageSec": 2361940,
+    "ageSec": 2396682,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -15023,7 +15023,7 @@
     "symbol": "Equity.US.SPY/USD",
     "price": 765.47926,
     "publishTime": 1787759686,
-    "ageSec": 8990604
+    "ageSec": 9025346
    },
    "redemptionRate": {
     "feedId": "9e916cc00d292da2367646ffd6537d6b8d0c3f15e2d5891ac44aed31291811a9",
@@ -15046,7 +15046,7 @@
     "symbol": "Crypto.NVDAX/USD",
     "price": 174.97155969,
     "publishTime": 1794388351,
-    "ageSec": 2361939,
+    "ageSec": 2396681,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -15057,7 +15057,7 @@
     "symbol": "Equity.US.NVDA/USD",
     "price": 211.01502999999997,
     "publishTime": 1787759686,
-    "ageSec": 8990604
+    "ageSec": 9025346
    },
    "redemptionRate": {
     "feedId": "b675c4e9f46d94afa9174a7df09966b77a2950970bb50a77ec8ad4fcfd8266f4",
@@ -15080,7 +15080,7 @@
     "symbol": "Crypto.TSLAX/USD",
     "price": 386.96927186,
     "publishTime": 1794388359,
-    "ageSec": 2361931,
+    "ageSec": 2396673,
     "basisPct": null,
     "flagged": null,
     "direction": null,
@@ -15091,7 +15091,7 @@
     "symbol": "Equity.US.TSLA/USD",
     "price": 365.275,
     "publishTime": 1789171199,
-    "ageSec": 7579091
+    "ageSec": 7613833
    },
    "redemptionRate": {
     "feedId": "997362625415627e9e3177f6c0d32f200d4a221ccadb3dddab80d6079d03ea24",
@@ -15124,7 +15124,7 @@
    "symbol": "ANTHROPIC",
    "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
    "quote": {
-    "mid": 76.68405395971752,
+    "mid": 76.75291235841333,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15136,7 +15136,7 @@
    "symbol": "SPACEX",
    "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
    "quote": {
-    "mid": 109.62235872827131,
+    "mid": 112.7337322657146,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15148,7 +15148,7 @@
    "symbol": "ANDURIL",
    "mint": "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB",
    "quote": {
-    "mid": 131.27094204523598,
+    "mid": 131.21305025131429,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15160,7 +15160,7 @@
    "symbol": "CRUSOE",
    "mint": "PrefHVWKEPEPjWTb2PtLoTuhyXXA8sfPqM4pXeCcb9v",
    "quote": {
-    "mid": 202.62877127740555,
+    "mid": 202.6235795817082,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15172,7 +15172,7 @@
    "symbol": "DATABRICKS",
    "mint": "PreDc2cmtrna6MC8z6pYMoQJbbJGAuimCK3AxQ81ZpQ",
    "quote": {
-    "mid": 279.44872170660665,
+    "mid": 279.4431781729029,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15184,7 +15184,7 @@
    "symbol": "ELEVENLABS",
    "mint": "Preyed6v4a4aEdqssFTHqVWmTKgrWG8Yi33KSztpJU1",
    "quote": {
-    "mid": 134.7751046949873,
+    "mid": 134.74831527765943,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15196,7 +15196,7 @@
    "symbol": "FIGUREAI",
    "mint": "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd",
    "quote": {
-    "mid": 156.00777427362618,
+    "mid": 153.63811638575223,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15208,7 +15208,7 @@
    "symbol": "HIGGSFIELD",
    "mint": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
    "quote": {
-    "mid": 558.6099431071922,
+    "mid": 558.7681859427914,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15220,7 +15220,7 @@
    "symbol": "KALSHI",
    "mint": "PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua",
    "quote": {
-    "mid": 891.682429779429,
+    "mid": 883.0743880236433,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15232,7 +15232,7 @@
    "symbol": "NEURALINK",
    "mint": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S",
    "quote": {
-    "mid": 404.3103831280171,
+    "mid": 400.4529340829754,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15244,7 +15244,7 @@
    "symbol": "OPENAI",
    "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
    "quote": {
-    "mid": 861.202993554912,
+    "mid": 860.2513300262723,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15274,7 +15274,7 @@
    "symbol": "POLYMARKET",
    "mint": "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP",
    "quote": {
-    "mid": 102.02519004274532,
+    "mid": 85.6592262984497,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15286,7 +15286,7 @@
    "symbol": "RAMP",
    "mint": "Pre5Ygpr1i66wM2Jgx22KSXfqG1nzbu6MidxjWkDWht",
    "quote": {
-    "mid": 173.87277218765945,
+    "mid": 176.45901001538363,
     "source": "issuer token price"
    },
    "xstock": null,
@@ -15298,7 +15298,7 @@
    "symbol": "ZIPLINE",
    "mint": "PreZb5ymo1x6fUf3pgXQWd3oBNWYDwmTa6PJ17dQqng",
    "quote": {
-    "mid": 127.62100141616115,
+    "mid": 127.61507760516164,
     "source": "issuer token price"
    },
    "xstock": null,
