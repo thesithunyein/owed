@@ -1,59 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-09T02:57:12.000Z",
-  "clock": 1796785032,
+  "generatedAt": "2026-12-09T19:31:21.000Z",
+  "clock": 1796844681,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 517,
     "total": 940,
-    "becameOutOfDate": 3,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "HPQx",
     "issuer": "xstocks",
-    "daysAgo": 0.06055555555555556,
+    "daysAgo": 0.7509375,
     "stored": 1.006737247353,
     "effective": 1.0137414789236316,
     "gapPct": 0.6957358127999802
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsQpEG5WPyZ5Pkno8mHrDXNfYNdeCUkgUEQcaHAQQ9g",
-      "symbol": "JKHYx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0026304441569642,
-      "gapPct": 0.2630444156964229,
-      "daysStale": 0.06055555555555556,
-      "message": "JKHYx: most apps show 1x and the blockchain uses 1.0026x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs1n717k7fpA1edvo1xndLzPGYnkF81MPFsW3CC8jiZ",
-      "symbol": "DCIx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0025098039215685,
-      "gapPct": 0.2509803921568521,
-      "daysStale": 0.06055555555555556,
-      "message": "DCIx: most apps show 1x and the blockchain uses 1.0025x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xsqbg1tmAvNT5332hhX4hMSznqf2NJ1tz2cNWmAkRD3",
-      "symbol": "AMKRx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.001869917669411,
-      "gapPct": 0.18699176694110253,
-      "daysStale": 0.06055555555555556,
-      "message": "AMKRx: most apps show 1x and the blockchain uses 1.0019x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-09T02:57:12.000Z",
