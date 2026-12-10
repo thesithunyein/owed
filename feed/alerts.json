@@ -1,26 +1,119 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-09T19:31:21.000Z",
-  "clock": 1796844681,
+  "generatedAt": "2026-12-10T11:44:13.000Z",
+  "clock": 1796903053,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
-    "current": 517,
+    "current": 521,
     "total": 940,
-    "becameOutOfDate": 0,
+    "becameOutOfDate": 4,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
-    "symbol": "HPQx",
+    "symbol": "MUUx",
     "issuer": "xstocks",
-    "daysAgo": 0.7509375,
-    "stored": 1.006737247353,
-    "effective": 1.0137414789236316,
-    "gapPct": 0.6957358127999802
+    "daysAgo": 0.2286226851851852,
+    "stored": 1.0038753207753208,
+    "effective": 1.0291090958839004,
+    "gapPct": 2.5136363636363512
   },
-  "events": [],
+  "events": [
+    {
+      "kind": "became-stale",
+      "mint": "Xs2Ejy1fMZtHrC4yb9nM4XzsVHVKnJEENi9PZmPqo1L",
+      "symbol": "INVPx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.0316916488222698,
+      "gapPct": 3.1691648822269824,
+      "daysStale": 0.4265393518518519,
+      "message": "INVPx: most apps show 1x and the blockchain uses 1.0317x."
+    },
+    {
+      "kind": "became-stale",
+      "mint": "XsWsRPQPNCtZj5G5k8bWRdAfd1x55Ct7qkHUiSzXZNH",
+      "symbol": "ABFx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.0222222222222221,
+      "gapPct": 2.2222222222222143,
+      "daysStale": 0.4265393518518519,
+      "message": "ABFx: most apps show 1x and the blockchain uses 1.0222x."
+    },
+    {
+      "kind": "became-stale",
+      "mint": "XshHCWPTRVkNuNc7bqfdw9PzBZzrted9u8YQwdkw49e",
+      "symbol": "SSEx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.0083698830409358,
+      "gapPct": 0.8369883040935777,
+      "daysStale": 0.4265393518518519,
+      "message": "SSEx: most apps show 1x and the blockchain uses 1.0084x."
+    },
+    {
+      "kind": "became-stale",
+      "mint": "XsESJA8L13skRorjkG6pMxKk2cPLthCeXoDsThiLhzc",
+      "symbol": "CWK.GBx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.0055192307692307,
+      "gapPct": 0.5519230769230665,
+      "daysStale": 0.4265393518518519,
+      "message": "CWK.GBx: most apps show 1x and the blockchain uses 1.0055x."
+    }
+  ],
   "history": [
+    {
+      "at": "2026-12-10T11:44:13.000Z",
+      "kind": "became-stale",
+      "symbol": "INVPx",
+      "mint": "Xs2Ejy1fMZtHrC4yb9nM4XzsVHVKnJEENi9PZmPqo1L",
+      "stored": 1,
+      "effective": 1.0316916488222698,
+      "gapPct": 3.1691648822269824,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "INVPx: most apps show 1x and the blockchain uses 1.0317x."
+    },
+    {
+      "at": "2026-12-10T11:44:13.000Z",
+      "kind": "became-stale",
+      "symbol": "ABFx",
+      "mint": "XsWsRPQPNCtZj5G5k8bWRdAfd1x55Ct7qkHUiSzXZNH",
+      "stored": 1,
+      "effective": 1.0222222222222221,
+      "gapPct": 2.2222222222222143,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "ABFx: most apps show 1x and the blockchain uses 1.0222x."
+    },
+    {
+      "at": "2026-12-10T11:44:13.000Z",
+      "kind": "became-stale",
+      "symbol": "SSEx",
+      "mint": "XshHCWPTRVkNuNc7bqfdw9PzBZzrted9u8YQwdkw49e",
+      "stored": 1,
+      "effective": 1.0083698830409358,
+      "gapPct": 0.8369883040935777,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "SSEx: most apps show 1x and the blockchain uses 1.0084x."
+    },
+    {
+      "at": "2026-12-10T11:44:13.000Z",
+      "kind": "became-stale",
+      "symbol": "CWK.GBx",
+      "mint": "XsESJA8L13skRorjkG6pMxKk2cPLthCeXoDsThiLhzc",
+      "stored": 1,
+      "effective": 1.0055192307692307,
+      "gapPct": 0.5519230769230665,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "CWK.GBx: most apps show 1x and the blockchain uses 1.0055x."
+    },
     {
       "at": "2026-12-09T02:57:12.000Z",
       "kind": "became-stale",
@@ -212,54 +305,6 @@
       "activatesAt": null,
       "secondsUntil": null,
       "message": "CLPHDx: most apps show 1x and the blockchain uses 1.008x."
-    },
-    {
-      "at": "2026-12-02T09:35:26.000Z",
-      "kind": "became-stale",
-      "symbol": "JPSTx",
-      "mint": "XsCAXu7xTaZMG9b9KJhNWYapuvNjxPuE4SysZq8uvMq",
-      "stored": 1.0144299387594244,
-      "effective": 1.0170259581119652,
-      "gapPct": 0.25590918143794106,
-      "activatesAt": null,
-      "secondsUntil": null,
-      "message": "JPSTx: most apps show 1.0144x and the blockchain uses 1.017x."
-    },
-    {
-      "at": "2026-12-02T09:35:26.000Z",
-      "kind": "became-stale",
-      "symbol": "SGOVx",
-      "mint": "XsYD72ntjj7ZwoFDZCDmN2gamTcLpnywqvG7PQN5vCN",
-      "stored": 1.0170111502394308,
-      "effective": 1.0192952213582327,
-      "gapPct": 0.22458663489226538,
-      "activatesAt": null,
-      "secondsUntil": null,
-      "message": "SGOVx: most apps show 1.017x and the blockchain uses 1.0193x."
-    },
-    {
-      "at": "2026-12-02T09:35:26.000Z",
-      "kind": "became-stale",
-      "symbol": "SPACEX",
-      "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
-      "stored": 1,
-      "effective": 5,
-      "gapPct": 400,
-      "activatesAt": null,
-      "secondsUntil": null,
-      "message": "SPACEX: most apps show 1x and the blockchain uses 5x."
-    },
-    {
-      "at": "2026-12-01T07:58:30.000Z",
-      "kind": "became-stale",
-      "symbol": "EXPDx",
-      "mint": "XsJB61YjcXkEf114fDGMMnWhhFf8a1x12Z6hARUUeAM",
-      "stored": 1,
-      "effective": 1.002847100176,
-      "gapPct": 0.28471001759999837,
-      "activatesAt": null,
-      "secondsUntil": null,
-      "message": "EXPDx: most apps show 1x and the blockchain uses 1.0028x."
     }
   ]
 }
