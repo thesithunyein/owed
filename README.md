@@ -43,7 +43,7 @@
 <!-- owed:stats:start -->
 > **517 of 925 official xStocks carry a stored multiplier field that is not the
 > value the Token-2022 runtime applies**
-> (classified at 2026-12-10 11:44 UTC); 7 are off by 100% or more, and 2 by a full 10x.
+> (classified at 2026-12-11 04:52 UTC); 7 are off by 100% or more, and 2 by a full 10x.
 > The same defect is live on a second issuer: **4 of 15 PreStocks mints**,
 > which are tokenized pre-IPO equity rather than public equity. Same Token-2022 extension,
 > same classifier, different issuer - so this is a property of how the assets are issued,
@@ -179,10 +179,10 @@ second one is what makes the finding systemic rather than a single vendor's bug:
 | … off by **10x** (10-for-1 splits) | **2** (`PPLTx`, `NFLXx`) |
 | … off by **≥100%** | **7** |
 | … off by **≥1%** | **60** |
-| … off by **≥0.5%** | **173** |
+| … off by **≥0.5%** | **174** |
 | Median magnitude of the gap | **0.35%** |
-| Median time since the stored field diverged | **30 days** |
-| Longest divergence | **427 days** (`GMEx`) |
+| Median time since the stored field diverged | **29 days** |
+| Longest divergence | **428 days** (`GMEx`) |
 | Mints with a **permanent delegate** (issuer can move anyone's tokens) | **925 / 925** |
 | Mints with a **pause authority** (issuer can freeze all transfers) | **925 / 925** |
 | Currently paused | 0 |
