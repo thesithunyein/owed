@@ -1,5 +1,5 @@
 {
- "clock": 1796964728,
+ "clock": 1797028305,
  "mints": [
   {
    "mint": "Xst6eFD4YT6sz9RLMysN9SyvaZWtraSdVJQGu5ZkAme",
@@ -610,14 +610,6 @@
    "effectiveTimestamp": 1796347800
   },
   {
-   "mint": "XsgPX8MYf23yPRv9DrT5ofHn4mThBZgkhboLHz5uSx7",
-   "symbol": "ESx",
-   "stale": true,
-   "stored": 1,
-   "next": 1.008140135854,
-   "effectiveTimestamp": 1789777800
-  },
-  {
    "mint": "XseFccApcVhrqASiXFM97ZkX7a2uDWbUWjC4T82LgAT",
    "symbol": "EXRx",
    "stale": true,
@@ -640,14 +632,6 @@
    "stored": 1,
    "next": 1.0080101716465353,
    "effectiveTimestamp": 1796175000
-  },
-  {
-   "mint": "XsTdkPyDNVtJYUjV7VhyZwtqQmA2Lg4DdTkRjYPD2gQ",
-   "symbol": "FISx",
-   "stale": true,
-   "stored": 1,
-   "next": 1.007995846314,
-   "effectiveTimestamp": 1789086600
   },
   {
    "mint": "XsGYpMvKbVt6ViHqRd7cF3s746dAMFBQWcC49hB9VVP",
@@ -840,14 +824,6 @@
    "stored": 1.0072309094397545,
    "next": 1.0143182908623667,
    "effectiveTimestamp": 1795829400
-  },
-  {
-   "mint": "XsJzAzVt6H498zDafSaWj3htVDYQPmh23jUAM2Rt2qn",
-   "symbol": "REGx",
-   "stale": true,
-   "stored": 1,
-   "next": 1.007017660337,
-   "effectiveTimestamp": 1789086600
   },
   {
    "mint": "XsWaSDd1S6YhQfsnTquL5ht2TGHe3mabeZ2Kvfpjsnc",
@@ -3626,14 +3602,6 @@
    "effectiveTimestamp": 1795829400
   },
   {
-   "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-   "symbol": "STRCx",
-   "stale": true,
-   "stored": 1.1123890303257877,
-   "next": 1.1135982802771893,
-   "effectiveTimestamp": 1796952600
-  },
-  {
    "mint": "XsvqNba1k4wF5ZEZ6Nrx8AXUDkKzAFuj4HaVDEemyYH",
    "symbol": "APHx",
    "stale": true,
@@ -3712,14 +3680,6 @@
    "stored": 1,
    "next": 1.001032455992,
    "effectiveTimestamp": 1790728200
-  },
-  {
-   "mint": "XsnARtma2bEi2x1JuKuznZa1QzQkLaedxHW6KeUCz8J",
-   "symbol": "WRBx",
-   "stale": true,
-   "stored": 1,
-   "next": 1.001000142878,
-   "effectiveTimestamp": 1789777800
   },
   {
    "mint": "XsVNxwvuQghf6TYBmCck75ddYD3KiWozujR8C67bPXC",
@@ -3826,14 +3786,6 @@
    "effectiveTimestamp": 1795138200
   },
   {
-   "mint": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
-   "symbol": "SATAx",
-   "stale": true,
-   "stored": 1.0806896710669085,
-   "next": 1.0814537643278141,
-   "effectiveTimestamp": 1796952600
-  },
-  {
    "mint": "Xs1xSyecLzT2u188qGFs1JTBXeE9RmBX1pc11o5X6U2",
    "symbol": "WWDx",
    "stale": true,
@@ -3896,14 +3848,6 @@
    "stored": 1.0005913161006927,
    "next": 1.0011685486054482,
    "effectiveTimestamp": 1795224600
-  },
-  {
-   "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
-   "symbol": "METAx",
-   "stale": true,
-   "stored": 1.002298265651938,
-   "next": 1.0028515433272898,
-   "effectiveTimestamp": 1789777800
   },
   {
    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
@@ -4146,12 +4090,68 @@
    "effectiveTimestamp": 1796693400
   },
   {
+   "mint": "XsnARtma2bEi2x1JuKuznZa1QzQkLaedxHW6KeUCz8J",
+   "symbol": "WRBx",
+   "stale": false,
+   "stored": 1.001000142878,
+   "next": 1.0019563384296577,
+   "effectiveTimestamp": 1797039000
+  },
+  {
+   "mint": "XsJzAzVt6H498zDafSaWj3htVDYQPmh23jUAM2Rt2qn",
+   "symbol": "REGx",
+   "stale": false,
+   "stored": 1.007017660337,
+   "next": 1.0146383345237695,
+   "effectiveTimestamp": 1797039000
+  },
+  {
+   "mint": "XsTdkPyDNVtJYUjV7VhyZwtqQmA2Lg4DdTkRjYPD2gQ",
+   "symbol": "FISx",
+   "stale": false,
+   "stored": 1.007995846314,
+   "next": 1.0215472527158633,
+   "effectiveTimestamp": 1797039000
+  },
+  {
+   "mint": "XsgPX8MYf23yPRv9DrT5ofHn4mThBZgkhboLHz5uSx7",
+   "symbol": "ESx",
+   "stale": false,
+   "stored": 1.008140135854,
+   "next": 1.016189632520874,
+   "effectiveTimestamp": 1797039000
+  },
+  {
    "mint": "XsGAnis8BY5TLxEGdPY1LeeqY1DHPcUkkBQWRyQaJya",
    "symbol": "ENHAx",
    "stale": false,
    "stored": 1,
    "next": 0.1,
    "effectiveTimestamp": 1793233800
+  },
+  {
+   "mint": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
+   "symbol": "SATAx",
+   "stale": false,
+   "stored": 1.0814537643278141,
+   "next": 1.082227662815884,
+   "effectiveTimestamp": 1797039000
+  },
+  {
+   "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+   "symbol": "STRCx",
+   "stale": false,
+   "stored": 1.1135982802771893,
+   "next": 1.1139615681022783,
+   "effectiveTimestamp": 1797039000
+  },
+  {
+   "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+   "symbol": "METAx",
+   "stale": false,
+   "stored": 1.0028515433272898,
+   "next": 1.0033877378486384,
+   "effectiveTimestamp": 1797039000
   },
   {
    "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
