@@ -1,37 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-13T07:07:52.000Z",
-  "clock": 1797145672,
+  "generatedAt": "2026-12-14T02:44:43.000Z",
+  "clock": 1797216283,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 521,
     "total": 940,
-    "becameOutOfDate": 1,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "WRBx",
     "issuer": "xstocks",
-    "daysAgo": 0.30060185185185184,
+    "daysAgo": 1.1178587962962963,
     "stored": 1.0019563384296577,
     "effective": 1.0115274279070152,
     "gapPct": 0.9552401746724781
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsnARtma2bEi2x1JuKuznZa1QzQkLaedxHW6KeUCz8J",
-      "symbol": "WRBx",
-      "issuer": "xstocks",
-      "stored": 1.0019563384296577,
-      "effective": 1.0115274279070152,
-      "gapPct": 0.9552401746724781,
-      "daysStale": 0.30060185185185184,
-      "message": "WRBx: most apps show 1.002x and the blockchain uses 1.0115x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-13T07:07:52.000Z",
