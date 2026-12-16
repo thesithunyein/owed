@@ -1,48 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-16T08:11:41.000Z",
-  "clock": 1797408701,
+  "generatedAt": "2026-12-16T20:28:57.000Z",
+  "clock": 1797452937,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 528,
     "total": 940,
-    "becameOutOfDate": 2,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "CTFJWx",
     "issuer": "xstocks",
-    "daysAgo": 0.27894675925925927,
+    "daysAgo": 0.7909375,
     "stored": 1,
     "effective": 1.0292642140468227,
     "gapPct": 2.9264214046822667
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsWgkRwEBBWSzUTXX8CU84LpRheciMF8o6ZdSMR3Gny",
-      "symbol": "CTFJWx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0292642140468227,
-      "gapPct": 2.9264214046822667,
-      "daysStale": 0.27894675925925927,
-      "message": "CTFJWx: most apps show 1x and the blockchain uses 1.0293x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xsg93jDV656ULQ5u9yT2x5DS9b4xGD8aDCtfESSW6Bb",
-      "symbol": "DISx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.005396238051,
-      "gapPct": 0.539623805099998,
-      "daysStale": 0.27894675925925927,
-      "message": "DISx: most apps show 1x and the blockchain uses 1.0054x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-16T08:11:41.000Z",
