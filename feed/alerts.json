@@ -1,70 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-17T03:39:43.000Z",
-  "clock": 1797478783,
+  "generatedAt": "2026-12-17T11:58:39.000Z",
+  "clock": 1797508719,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 532,
     "total": 940,
-    "becameOutOfDate": 4,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "UU.GBx",
     "issuer": "xstocks",
-    "daysAgo": 0.09008101851851852,
+    "daysAgo": 0.4365625,
     "stored": 1,
     "effective": 1.0118768046198268,
     "gapPct": 1.1876804619826764
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsSZEaqC9B6ac1aAYnNSXWUS1moV2MCYQMTFo6Cv7s9",
-      "symbol": "UU.GBx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0118768046198268,
-      "gapPct": 1.1876804619826764,
-      "daysStale": 0.09008101851851852,
-      "message": "UU.GBx: most apps show 1x and the blockchain uses 1.0119x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsmZTCZ66HMRvK87zwbicJ9sthjqvu5GVbRV57mgTpc",
-      "symbol": "GAWx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0072765072765073,
-      "gapPct": 0.7276507276507305,
-      "daysStale": 0.09008101851851852,
-      "message": "GAWx: most apps show 1x and the blockchain uses 1.0073x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XswAx2kd4aKQtTszJ4zuA4nAY49hHzT82Vn8DqNcktY",
-      "symbol": "CRBGx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0056818181818181,
-      "gapPct": 0.5681818181818121,
-      "daysStale": 0.09008101851851852,
-      "message": "CRBGx: most apps show 1x and the blockchain uses 1.0057x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsaX2uNTuVMLS9suc8XfPmUqgjtatcJKgdfRtnXJ4pf",
-      "symbol": "HLMAx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.002937820878494,
-      "gapPct": 0.2937820878494035,
-      "daysStale": 0.09008101851851852,
-      "message": "HLMAx: most apps show 1x and the blockchain uses 1.0029x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-17T03:39:43.000Z",
