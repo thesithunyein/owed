@@ -1,44 +1,50 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-18T21:21:23.000Z",
-  "clock": 1797628883,
+  "generatedAt": "2026-12-19T02:50:21.000Z",
+  "clock": 1797648621,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
-    "current": 530,
+    "current": 531,
     "total": 940,
-    "becameOutOfDate": 0,
-    "activationImminent": 1
+    "becameOutOfDate": 1,
+    "activationImminent": 0
   },
-  "nextActivation": {
-    "symbol": "USPXx",
-    "stored": 1.001926961395,
-    "next": 1.004847455295156,
-    "activatesAt": 1797638100,
-    "secondsUntil": 9217
-  },
+  "nextActivation": null,
   "mostRecent": {
-    "symbol": "FSMLx",
+    "symbol": "LAMRx",
     "issuer": "xstocks",
-    "daysAgo": 0.3933217592592593,
-    "stored": 1.001700362797,
-    "effective": 1.0036236205815925,
-    "gapPct": 0.19199930997551018
+    "daysAgo": 0.05579861111111111,
+    "stored": 1.007867311491,
+    "effective": 1.0174692340934204,
+    "gapPct": 0.9526970954356839
   },
   "events": [
     {
-      "kind": "activation-imminent",
+      "kind": "became-stale",
       "mint": "XsBNz5UKYqcALjS5Xnm7HesMapyKLxkmfWPGHBek36x",
       "symbol": "USPXx",
       "issuer": "xstocks",
       "stored": 1.001926961395,
       "effective": 1.004847455295156,
-      "activatesAt": 1797638100,
-      "secondsUntil": 9217,
-      "message": "USPXx: a stock split takes effect in 3h. Apps showing 1.0019x today will be wrong from that moment, when the blockchain moves to 1.0048x."
+      "gapPct": 0.2914877044619901,
+      "daysStale": 0.12177083333333333,
+      "message": "USPXx: most apps show 1.0019x and the blockchain uses 1.0048x."
     }
   ],
   "history": [
+    {
+      "at": "2026-12-19T02:50:21.000Z",
+      "kind": "became-stale",
+      "symbol": "USPXx",
+      "mint": "XsBNz5UKYqcALjS5Xnm7HesMapyKLxkmfWPGHBek36x",
+      "stored": 1.001926961395,
+      "effective": 1.004847455295156,
+      "gapPct": 0.2914877044619901,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "USPXx: most apps show 1.0019x and the blockchain uses 1.0048x."
+    },
     {
       "at": "2026-12-18T21:21:23.000Z",
       "kind": "activation-imminent",
@@ -266,18 +272,6 @@
       "activatesAt": 1797557400,
       "secondsUntil": 14170,
       "message": "OMCx: a stock split takes effect in 4h. Apps showing 1.0071x today will be wrong from that moment, when the blockchain moves to 1.0137x."
-    },
-    {
-      "at": "2026-12-17T21:33:50.000Z",
-      "kind": "activation-imminent",
-      "symbol": "IFFx",
-      "mint": "XsXhUW1Mcpff3vCZWb7v3USU5Zpg1nvFPyfzF3XD6NP",
-      "stored": 1.003297609233,
-      "effective": 1.0068432779261407,
-      "gapPct": null,
-      "activatesAt": 1797557400,
-      "secondsUntil": 14170,
-      "message": "IFFx: a stock split takes effect in 4h. Apps showing 1.0033x today will be wrong from that moment, when the blockchain moves to 1.0068x."
     }
   ]
 }
