@@ -1,59 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-20T02:33:02.000Z",
-  "clock": 1797733982,
+  "generatedAt": "2026-12-20T11:16:23.000Z",
+  "clock": 1797765383,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 534,
     "total": 940,
-    "becameOutOfDate": 3,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "XLEx",
     "issuer": "xstocks",
-    "daysAgo": 0.10974537037037037,
+    "daysAgo": 0.4731828703703704,
     "stored": 1.0091704440395326,
     "effective": 1.0138530806079404,
     "gapPct": 0.46400849292256297
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "Xs54CrhmpVp6uxZXwgSTegrRH2kShh88XFPzgf4BExu",
-      "symbol": "XLEx",
-      "issuer": "xstocks",
-      "stored": 1.0091704440395326,
-      "effective": 1.0138530806079404,
-      "gapPct": 0.46400849292256297,
-      "daysStale": 0.10974537037037037,
-      "message": "XLEx: most apps show 1.0092x and the blockchain uses 1.0139x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsAk6BoV4kBXUM6WXodKyM21CN92G9jArwAzFvbh3LX",
-      "symbol": "XOPx",
-      "issuer": "xstocks",
-      "stored": 1.0063282602985992,
-      "effective": 1.0105001884488123,
-      "gapPct": 0.4145693124999905,
-      "daysStale": 0.10974537037037037,
-      "message": "XOPx: most apps show 1.0063x and the blockchain uses 1.0105x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsbZDdYJKxEBQASz4KBj23NRgymXw2NK6mbNQ6PYhC7",
-      "symbol": "FEZx",
-      "issuer": "xstocks",
-      "stored": 1.012259090573938,
-      "effective": 1.0156633048551633,
-      "gapPct": 0.33629871175522297,
-      "daysStale": 0.10974537037037037,
-      "message": "FEZx: most apps show 1.0123x and the blockchain uses 1.0157x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-20T02:33:02.000Z",
