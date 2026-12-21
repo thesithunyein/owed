@@ -1,26 +1,50 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-21T02:51:08.000Z",
-  "clock": 1797821468,
+  "generatedAt": "2026-12-21T13:39:34.000Z",
+  "clock": 1797860374,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
-    "current": 534,
+    "current": 535,
     "total": 940,
-    "becameOutOfDate": 0,
+    "becameOutOfDate": 1,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
-    "symbol": "XLEx",
+    "symbol": "SMHx",
     "issuer": "xstocks",
-    "daysAgo": 1.1223148148148148,
-    "stored": 1.0091704440395326,
-    "effective": 1.0138530806079404,
-    "gapPct": 0.46400849292256297
+    "daysAgo": 0.27747685185185184,
+    "stored": 1,
+    "effective": 1.0018472408151122,
+    "gapPct": 0.18472408151122277
   },
-  "events": [],
+  "events": [
+    {
+      "kind": "became-stale",
+      "mint": "XstuBvLo7soZzj3beCCPonHpR3eUfPNSeQzw35Swons",
+      "symbol": "SMHx",
+      "issuer": "xstocks",
+      "stored": 1,
+      "effective": 1.0018472408151122,
+      "gapPct": 0.18472408151122277,
+      "daysStale": 0.27747685185185184,
+      "message": "SMHx: most apps show 1x and the blockchain uses 1.0018x."
+    }
+  ],
   "history": [
+    {
+      "at": "2026-12-21T13:39:34.000Z",
+      "kind": "became-stale",
+      "symbol": "SMHx",
+      "mint": "XstuBvLo7soZzj3beCCPonHpR3eUfPNSeQzw35Swons",
+      "stored": 1,
+      "effective": 1.0018472408151122,
+      "gapPct": 0.18472408151122277,
+      "activatesAt": null,
+      "secondsUntil": null,
+      "message": "SMHx: most apps show 1x and the blockchain uses 1.0018x."
+    },
     {
       "at": "2026-12-20T02:33:02.000Z",
       "kind": "became-stale",
@@ -248,18 +272,6 @@
       "activatesAt": 1797724500,
       "secondsUntil": 46058,
       "message": "XLEx: a stock split takes effect in 13h. Apps showing 1.0092x today will be wrong from that moment, when the blockchain moves to 1.0139x."
-    },
-    {
-      "at": "2026-12-19T11:07:22.000Z",
-      "kind": "activation-imminent",
-      "symbol": "TBLLx",
-      "mint": "XsqBC5tcVQLYt8wqGCHRnAUUecbRYXoJCReD6w7QEKp",
-      "stored": 1.0255189631955848,
-      "effective": 1.0287155888806923,
-      "gapPct": null,
-      "activatesAt": 1797681600,
-      "secondsUntil": 3158,
-      "message": "TBLLx: a stock split takes effect in 1h. Apps showing 1.0255x today will be wrong from that moment, when the blockchain moves to 1.0287x."
     }
   ]
 }
