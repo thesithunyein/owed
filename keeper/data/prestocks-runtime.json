@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T13:02:49.000Z",
+ "checkedAt": "2026-12-22T22:33:19.000Z",
  "rpc": "https://api.mainnet-beta.solana.com",
  "issuer": "prestocks",
  "method": "getTokenSupply: uiAmountString / (amount / 10^decimals)",
@@ -26,7 +26,7 @@
    "storedMultiplier": 1,
    "pendingMultiplier": 5,
    "activation": 1781065800,
-   "measuredRatio": 5.000000000000001,
+   "measuredRatio": 5,
    "rulePredicts": 5,
    "verdict": "STALE_CONFIRMED"
   },
@@ -116,7 +116,7 @@
    "storedMultiplier": 1,
    "pendingMultiplier": 1.4861347,
    "activation": 1784305800,
-   "measuredRatio": 1.4861346999992489,
+   "measuredRatio": 1.4861346999994425,
    "rulePredicts": 1.4861347,
    "verdict": "STALE_CONFIRMED"
   },
