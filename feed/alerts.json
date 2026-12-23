@@ -1,92 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-23T03:47:08.000Z",
-  "clock": 1797997628,
+  "generatedAt": "2026-12-23T12:46:51.000Z",
+  "clock": 1798030011,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 537,
     "total": 940,
-    "becameOutOfDate": 6,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
-    "symbol": "MDTx",
+    "symbol": "TQQQx",
     "issuer": "xstocks",
-    "daysAgo": 0.09523148148148149,
-    "stored": 1.0357206345492815,
-    "effective": 1.0417280367260442,
-    "gapPct": 0.5800214822771155
+    "daysAgo": 0.24086805555555554,
+    "stored": 2.0116905979372675,
+    "effective": 2.016955251717544,
+    "gapPct": 0.2617029569892404
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsDgw22qRLTv5Uwuzn6T63cW69exG41T6gwQhEK22u2",
-      "symbol": "MDTx",
-      "issuer": "xstocks",
-      "stored": 1.0357206345492815,
-      "effective": 1.0417280367260442,
-      "gapPct": 0.5800214822771155,
-      "daysStale": 0.09523148148148149,
-      "message": "MDTx: most apps show 1.0357x and the blockchain uses 1.0417x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsNufzbQz3zzhuGTSBi73Rds6wo1ghjn74ooK7ZbLVX",
-      "symbol": "CINFx",
-      "issuer": "xstocks",
-      "stored": 1.003967918953,
-      "effective": 1.0076735951217144,
-      "gapPct": 0.36910304590001,
-      "daysStale": 0.09523148148148149,
-      "message": "CINFx: most apps show 1.004x and the blockchain uses 1.0077x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XstJ1deKwoZVAzj1oF14s7g8ZPLumJKyiQXysym5duM",
-      "symbol": "RLx",
-      "issuer": "xstocks",
-      "stored": 1.001989427613,
-      "effective": 1.003848209081059,
-      "gapPct": 0.18550908990000448,
-      "daysStale": 0.09523148148148149,
-      "message": "RLx: most apps show 1.002x and the blockchain uses 1.0038x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xseo8tgCZfkHxWS9xbFYeKFyMSbWEvZGFV1Gh53GtCV",
-      "symbol": "DHRx",
-      "issuer": "xstocks",
-      "stored": 1.0070561304429082,
-      "effective": 1.008243746651906,
-      "gapPct": 0.11792949500000205,
-      "daysStale": 0.09523148148148149,
-      "message": "DHRx: most apps show 1.0071x and the blockchain uses 1.0082x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
-      "symbol": "SATAx",
-      "issuer": "xstocks",
-      "stored": 1.086792998686161,
-      "effective": 1.0874833315790633,
-      "gapPct": 0.06352018219999422,
-      "daysStale": 0.09523148148148149,
-      "message": "SATAx: most apps show 1.0868x and the blockchain uses 1.0875x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-      "symbol": "STRCx",
-      "issuer": "xstocks",
-      "stored": 1.1169345180547978,
-      "effective": 1.1173887411205219,
-      "gapPct": 0.04066693780000463,
-      "daysStale": 0.09523148148148149,
-      "message": "STRCx: most apps show 1.1169x and the blockchain uses 1.1174x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-23T03:47:08.000Z",
