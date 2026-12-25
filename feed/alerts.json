@@ -1,114 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-25T03:35:21.000Z",
-  "clock": 1798169721,
+  "generatedAt": "2026-12-25T12:43:44.000Z",
+  "clock": 1798202624,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
-    "current": 539,
+    "current": 538,
     "total": 940,
-    "becameOutOfDate": 8,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "MOx",
     "issuer": "xstocks",
-    "daysAgo": 0.0870486111111111,
+    "daysAgo": 0.4678703703703704,
     "stored": 1.011004107067,
     "effective": 1.0211507124812227,
     "gapPct": 1.0036166365000154
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsztStxbbGZE63p8DyD8YCpzyWFJwwy2PNcyaf3cZz8",
-      "symbol": "MOx",
-      "issuer": "xstocks",
-      "stored": 1.011004107067,
-      "effective": 1.0211507124812227,
-      "gapPct": 1.0036166365000154,
-      "daysStale": 0.0870486111111111,
-      "message": "MOx: most apps show 1.011x and the blockchain uses 1.0212x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XscRMWo5xvLxenVLxmodRqZC3UJwACXoxAEEGQzrzKd",
-      "symbol": "MKCx",
-      "issuer": "xstocks",
-      "stored": 1.007371654234,
-      "effective": 1.0148499590907325,
-      "gapPct": 0.7423580785999917,
-      "daysStale": 0.0870486111111111,
-      "message": "MKCx: most apps show 1.0074x and the blockchain uses 1.0148x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xsr6MgLKmoEmN4aL78MQ2q98R8wJnZ3FaCZUMwkNbNU",
-      "symbol": "XELx",
-      "issuer": "xstocks",
-      "stored": 1.00559263754,
-      "effective": 1.0107917094225063,
-      "gapPct": 0.5170157068000059,
-      "daysStale": 0.0870486111111111,
-      "message": "XELx: most apps show 1.0056x and the blockchain uses 1.0108x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xstq2wirnUgqHdMvvWafGVbdtg9y845zxAy7iVixkRU",
-      "symbol": "PKGx",
-      "issuer": "xstocks",
-      "stored": 1.00450141473,
-      "effective": 1.009030275932646,
-      "gapPct": 0.4508566276000048,
-      "daysStale": 0.0870486111111111,
-      "message": "PKGx: most apps show 1.0045x and the blockchain uses 1.009x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsfsBjSZoXXKJsxoSt8TyLYsjhBAKFaDPZTCQbFRirP",
-      "symbol": "GEx",
-      "issuer": "xstocks",
-      "stored": 1.001062798811,
-      "effective": 1.0019773541283725,
-      "gapPct": 0.0913584360999975,
-      "daysStale": 0.0870486111111111,
-      "message": "GEx: most apps show 1.0011x and the blockchain uses 1.002x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
-      "symbol": "SATAx",
-      "issuer": "xstocks",
-      "stored": 1.088167094896231,
-      "effective": 1.0888256360438109,
-      "gapPct": 0.06051838459999459,
-      "daysStale": 0.0870486111111111,
-      "message": "SATAx: most apps show 1.0882x and the blockchain uses 1.0888x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-      "symbol": "STRCx",
-      "issuer": "xstocks",
-      "stored": 1.1187505799271964,
-      "effective": 1.1190904191068152,
-      "gapPct": 0.03037667070000527,
-      "daysStale": 0.0870486111111111,
-      "message": "STRCx: most apps show 1.1188x and the blockchain uses 1.1191x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsQLZycSZ7QnBBdBXQaTbQdiUcbRqjNJgyBGAMzhHav",
-      "symbol": "MUx",
-      "issuer": "xstocks",
-      "stored": 1.0005117992960542,
-      "effective": 1.0006499933514947,
-      "gapPct": 0.013812336400009784,
-      "daysStale": 0.0870486111111111,
-      "message": "MUx: most apps show 1.0005x and the blockchain uses 1.0006x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-25T03:35:21.000Z",
