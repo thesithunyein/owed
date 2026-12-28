@@ -1,8 +1,8 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-27T21:37:29.000Z",
-  "clock": 1798407449,
+  "generatedAt": "2026-12-28T03:35:21.000Z",
+  "clock": 1798428921,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 538,
@@ -14,7 +14,7 @@
   "mostRecent": {
     "symbol": "MOx",
     "issuer": "xstocks",
-    "daysAgo": 2.8385300925925927,
+    "daysAgo": 3.0870486111111113,
     "stored": 1.011004107067,
     "effective": 1.0211507124812227,
     "gapPct": 1.0036166365000154
