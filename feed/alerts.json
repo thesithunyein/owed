@@ -1,70 +1,25 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2026-12-30T03:53:32.000Z",
-  "clock": 1798602812,
+  "generatedAt": "2026-12-30T13:15:57.000Z",
+  "clock": 1798636557,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 538,
     "total": 940,
-    "becameOutOfDate": 4,
+    "becameOutOfDate": 0,
     "activationImminent": 0
   },
   "nextActivation": null,
   "mostRecent": {
     "symbol": "BENx",
     "issuer": "xstocks",
-    "daysAgo": 0.09967592592592593,
+    "daysAgo": 0.49024305555555553,
     "stored": 1,
     "effective": 1.0075579549063194,
     "gapPct": 0.7557954906319386
   },
-  "events": [
-    {
-      "kind": "became-stale",
-      "mint": "XsHXhZf6yLqBvcbuswpbio7m6yNTMrMiQWWN7csQMAr",
-      "symbol": "BENx",
-      "issuer": "xstocks",
-      "stored": 1,
-      "effective": 1.0075579549063194,
-      "gapPct": 0.7557954906319386,
-      "daysStale": 0.09967592592592593,
-      "message": "BENx: most apps show 1x and the blockchain uses 1.0076x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsE48wmot6dKRcCGVQUXFSrpnRZ4U4yC762ZktjkoGW",
-      "symbol": "ZBHx",
-      "issuer": "xstocks",
-      "stored": 1.001839281804,
-      "effective": 1.003437050926412,
-      "gapPct": 0.15948357699999693,
-      "daysStale": 0.09967592592592593,
-      "message": "ZBHx: most apps show 1.0018x and the blockchain uses 1.0034x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "XsAxB3xLnt7xto5ChiSbVNHBoXcXzKuzS7FieiNYwtY",
-      "symbol": "SATAx",
-      "issuer": "xstocks",
-      "stored": 1.089479139713426,
-      "effective": 1.0901353107128902,
-      "gapPct": 0.060227954399993955,
-      "daysStale": 0.09967592592592593,
-      "message": "SATAx: most apps show 1.0895x and the blockchain uses 1.0901x."
-    },
-    {
-      "kind": "became-stale",
-      "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
-      "symbol": "STRCx",
-      "issuer": "xstocks",
-      "stored": 1.119430706078369,
-      "effective": 1.1197704078913155,
-      "gapPct": 0.030345943800003106,
-      "daysStale": 0.09967592592592593,
-      "message": "STRCx: most apps show 1.1194x and the blockchain uses 1.1198x."
-    }
-  ],
+  "events": [],
   "history": [
     {
       "at": "2026-12-30T03:53:32.000Z",
