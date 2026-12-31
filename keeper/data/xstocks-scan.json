@@ -1,12 +1,12 @@
 {
- "scannedAt": "2026-12-31T13:34:18.000Z",
+ "scannedAt": "2026-12-31T22:53:32.000Z",
  "rpc": "https://api.mainnet-beta.solana.com",
  "totalOfficial": 925,
  "totalRead": 925,
  "failed": 0,
  "stats": {
-  "readerTrap": 543,
-  "pending": 0,
+  "readerTrap": 529,
+  "pending": 15,
   "pausable": 925,
   "permanentDelegate": 925,
   "paused": 0
@@ -920,8 +920,8 @@
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
-    "newMultiplier": "1",
-    "newMultiplierEffectiveTimestamp": 0
+    "newMultiplier": "1.0011736526946107",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -1394,9 +1394,9 @@
    "supply": "10009315207984",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.0049024822695036",
-    "newMultiplierEffectiveTimestamp": 1792197000
+    "multiplier": "1.0049024822695036",
+    "newMultiplier": "1.0095358315449467",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -3219,9 +3219,9 @@
    "supply": "1698637712980",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1.0002444237463104",
-    "newMultiplier": "1.0003642955316614",
-    "newMultiplierEffectiveTimestamp": 1790814600
+    "multiplier": "1.0003642955316614",
+    "newMultiplier": "1.000502370991617",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -12769,9 +12769,9 @@
    "supply": "4573067731158",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.006618479174",
-    "newMultiplierEffectiveTimestamp": 1790728200
+    "multiplier": "1.006618479174",
+    "newMultiplier": "1.0133354438506763",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -14244,9 +14244,9 @@
    "supply": "6878404809800",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.002392102266",
-    "newMultiplierEffectiveTimestamp": 1790814600
+    "multiplier": "1.002392102266",
+    "newMultiplier": "1.0051986130518493",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -16044,9 +16044,9 @@
    "supply": "2308075989901",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.001756805207",
-    "newMultiplierEffectiveTimestamp": 1790901000
+    "multiplier": "1.001756805207",
+    "newMultiplier": "1.003306963849811",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -16594,9 +16594,9 @@
    "supply": "6654296723482",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.002265919413",
-    "newMultiplierEffectiveTimestamp": 1790901000
+    "multiplier": "1.002265919413",
+    "newMultiplier": "1.0041457943028158",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -16644,9 +16644,9 @@
    "supply": "2784222737819",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.001622741573",
-    "newMultiplierEffectiveTimestamp": 1790814600
+    "multiplier": "1.001622741573",
+    "newMultiplier": "1.0029099209124006",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -16794,9 +16794,9 @@
    "supply": "6097831777835",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.003688641961",
-    "newMultiplierEffectiveTimestamp": 1790814600
+    "multiplier": "1.003688641961",
+    "newMultiplier": "1.007897911858386",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -16819,9 +16819,9 @@
    "supply": "35827585367049",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.005039123631",
-    "newMultiplierEffectiveTimestamp": 1790382600
+    "multiplier": "1.005039123631",
+    "newMultiplier": "1.009941010904603",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -17544,9 +17544,9 @@
    "supply": "3251921176891",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1",
-    "newMultiplier": "1.004553786436",
-    "newMultiplierEffectiveTimestamp": 1790814600
+    "multiplier": "1.004553786436",
+    "newMultiplier": "1.0089566148830187",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -19891,7 +19891,7 @@
    "symbol": "SPCXx",
    "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
    "decimals": 8,
-   "supply": "55996431866784",
+   "supply": "55996430775780",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -20669,9 +20669,9 @@
    "supply": "14794170885400",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1.0901353107128902",
-    "newMultiplier": "1.0909129484360987",
-    "newMultiplierEffectiveTimestamp": 1798680600
+    "multiplier": "1.0909129484360987",
+    "newMultiplier": "1.0916874143506519",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -21569,9 +21569,9 @@
    "supply": "18738011663027",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1.121512168683761",
-    "newMultiplier": "1.1225554358172638",
-    "newMultiplierEffectiveTimestamp": 1798680600
+    "multiplier": "1.1225554358172638",
+    "newMultiplier": "1.1229076653235963",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -21591,7 +21591,7 @@
    "symbol": "GMEx",
    "mint": "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc",
    "decimals": 8,
-   "supply": "71983755796494",
+   "supply": "71983755618796",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -21641,7 +21641,7 @@
    "symbol": "AMDx",
    "mint": "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF",
    "decimals": 8,
-   "supply": "7148076970221",
+   "supply": "7148076969506",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -21841,7 +21841,7 @@
    "symbol": "IBMx",
    "mint": "XspwhyYPdWVM8XBHZnpS9hgyag9MKjLRyE3tVfmCbSr",
    "decimals": 8,
-   "supply": "5442776526959",
+   "supply": "5442776300028",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0204029187943977",
@@ -21866,7 +21866,7 @@
    "symbol": "WMTx",
    "mint": "Xs151QeqTCiuKtinzfRATnUESM2xTU6V9Wy8Vy538ci",
    "decimals": 8,
-   "supply": "13294777896505",
+   "supply": "13294777896504",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0071845610241497",
@@ -22141,7 +22141,7 @@
    "symbol": "JNJx",
    "mint": "XsGVi5eo1Dh2zUpic4qACcjuWGjNv8GCt3dm5XcX6Dn",
    "decimals": 8,
-   "supply": "7160317779365",
+   "supply": "7160317779075",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0195885202077413",
@@ -22241,7 +22241,7 @@
    "symbol": "KOx",
    "mint": "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ",
    "decimals": 8,
-   "supply": "21122191287198",
+   "supply": "21122190950310",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0225601246249238",
@@ -22291,7 +22291,7 @@
    "symbol": "UNHx",
    "mint": "XszvaiXGPwvk2nwb3o9C1CX4K6zH8sez11E6uyup6fe",
    "decimals": 8,
-   "supply": "4939088183143",
+   "supply": "4939088183142",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0273478685368111",
@@ -22316,7 +22316,7 @@
    "symbol": "XOMx",
    "mint": "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh",
    "decimals": 8,
-   "supply": "11974763619433",
+   "supply": "11974763618053",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.017648970535191",
@@ -22341,7 +22341,7 @@
    "symbol": "PFEx",
    "mint": "XsAtbqkAP1HJxy7hFDeq7ok6yM43DQ9mQ1Rh861X8rw",
    "decimals": 8,
-   "supply": "60970388899013",
+   "supply": "60970388899010",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0537129709103943",
@@ -22366,7 +22366,7 @@
    "symbol": "NFLXx",
    "mint": "XsEH7wWfJJu2ZT3UCFeVfALnVA6CP5ur7Ee11KmzVpL",
    "decimals": 8,
-   "supply": "15505682002031",
+   "supply": "15505682001940",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22391,7 +22391,7 @@
    "symbol": "AVGOx",
    "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
    "decimals": 8,
-   "supply": "4558005479847",
+   "supply": "4558005479765",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0061623180646875",
@@ -22441,7 +22441,7 @@
    "symbol": "BRK.Bx",
    "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
    "decimals": 8,
-   "supply": "3223508505624",
+   "supply": "3223508505604",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22466,7 +22466,7 @@
    "symbol": "MCDx",
    "mint": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
    "decimals": 8,
-   "supply": "5463668521503",
+   "supply": "5463668021034",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0211807004882871",
@@ -22491,7 +22491,7 @@
    "symbol": "PLTRx",
    "mint": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
    "decimals": 8,
-   "supply": "14686792655866",
+   "supply": "14686792462887",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22516,12 +22516,12 @@
    "symbol": "STRCx",
    "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
    "decimals": 8,
-   "supply": "46991912835876",
+   "supply": "46991912824765",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1.1197704078913155",
-    "newMultiplier": "1.1213505697412545",
-    "newMultiplierEffectiveTimestamp": 1798680600
+    "multiplier": "1.1213505697412545",
+    "newMultiplier": "1.121689346348847",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -22591,7 +22591,7 @@
    "symbol": "CVXx",
    "mint": "XsNNMt7WTNA2sV3jrb1NNfNgapxRF5i4i6GcnTRRHts",
    "decimals": 8,
-   "supply": "9478398361646",
+   "supply": "9478398359226",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0295541831890767",
@@ -22616,7 +22616,7 @@
    "symbol": "INTCx",
    "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
    "decimals": 8,
-   "supply": "41635106900451",
+   "supply": "41635106799106",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22641,7 +22641,7 @@
    "symbol": "TQQQx",
    "mint": "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc",
    "decimals": 8,
-   "supply": "28722992321377",
+   "supply": "28722992321376",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "2.0116905979372675",
@@ -22666,7 +22666,7 @@
    "symbol": "COINx",
    "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
    "decimals": 8,
-   "supply": "19100374288025",
+   "supply": "19100373378598",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22694,9 +22694,9 @@
    "supply": "22969443135204",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
-    "multiplier": "1.0180864518101183",
-    "newMultiplier": "1.020838542807334",
-    "newMultiplierEffectiveTimestamp": 1790901000
+    "multiplier": "1.020838542807334",
+    "newMultiplier": "1.023073123490382",
+    "newMultiplierEffectiveTimestamp": 1798767000
    },
    "security": {
     "permanentDelegate": {
@@ -22716,7 +22716,7 @@
    "symbol": "GOOGLx",
    "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
    "decimals": 8,
-   "supply": "16040176448895",
+   "supply": "16040176430851",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0023772500603487",
@@ -22741,7 +22741,7 @@
    "symbol": "AAPLx",
    "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
    "decimals": 8,
-   "supply": "15375999408407",
+   "supply": "15375999270268",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0032690125398187",
@@ -22766,7 +22766,7 @@
    "symbol": "MSTRx",
    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
    "decimals": 8,
-   "supply": "96212131783026",
+   "supply": "96212131781937",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22791,7 +22791,7 @@
    "symbol": "MSFTx",
    "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
    "decimals": 8,
-   "supply": "10496814703060",
+   "supply": "10496814485178",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0059033904787456",
@@ -22891,7 +22891,7 @@
    "symbol": "HOODx",
    "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
    "decimals": 8,
-   "supply": "59738759671573",
+   "supply": "59738759557649",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22916,7 +22916,7 @@
    "symbol": "METAx",
    "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
    "decimals": 8,
-   "supply": "7237601869029",
+   "supply": "7237601848706",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0028515433272898",
@@ -22941,7 +22941,7 @@
    "symbol": "GLDx",
    "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
    "decimals": 8,
-   "supply": "11626483264618",
+   "supply": "11626483252565",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -22966,7 +22966,7 @@
    "symbol": "QQQx",
    "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
    "decimals": 8,
-   "supply": "8435924107336",
+   "supply": "8435923883061",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0034560758968376",
@@ -22991,7 +22991,7 @@
    "symbol": "CRCLx",
    "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
    "decimals": 8,
-   "supply": "120149309366500",
+   "supply": "120149309363070",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -23016,7 +23016,7 @@
    "symbol": "AMZNx",
    "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
    "decimals": 8,
-   "supply": "17229358774783",
+   "supply": "17229358458405",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
@@ -23041,7 +23041,7 @@
    "symbol": "SPYx",
    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
    "decimals": 8,
-   "supply": "9523010776165",
+   "supply": "9523010759599",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.0097654634480615",
@@ -23066,7 +23066,7 @@
    "symbol": "NVDAx",
    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
    "decimals": 8,
-   "supply": "78162491272742",
+   "supply": "78162487623556",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1.001701196801074",
@@ -23091,7 +23091,7 @@
    "symbol": "TSLAx",
    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
    "decimals": 8,
-   "supply": "22963250069012",
+   "supply": "22963249068597",
    "scaledState": {
     "authority": "S7vYFFWH6BjJyEsdrPQpqpYTqLTrPRK6KW3VwsJuRaS",
     "multiplier": "1",
