@@ -1,8 +1,8 @@
 {
   "feed": "owed/xstocks-risk",
   "version": "1.2.0",
-  "generatedAt": "2027-01-02T03:50:00.000Z",
-  "clock": 1798861800,
+  "generatedAt": "2027-01-02T12:42:28.000Z",
+  "clock": 1798893748,
   "source": {
     "rpc": "https://api.mainnet-beta.solana.com",
     "assetList": "xstocks-solana.json (official xStocks Solana list)",
@@ -66,7 +66,7 @@
   "pyth": {
     "status": "ok",
     "reason": null,
-    "checkedAt": "2027-01-02T03:49:59.000Z",
+    "checkedAt": "2027-01-02T12:42:28.000Z",
     "rule": "basisPct = (issuerQuoteMid / pythPrice - 1) * 100, where issuerQuoteMid is (bid + ask) / 2 from the issuer's own list (xStocks quotes in cents, divided by 100; PreStocks quotes in dollars) and pythPrice is the latest value of the Pyth feed named in xstock.feedId, read from its push-oracle account on Solana.",
     "tolerancePct": 1,
     "freshnessBoundSec": 86400,
@@ -76,7 +76,7 @@
     },
     "referenceOnly": "equity and redemptionRate feed ids are published as reference. Only the xstock comparison (same asset, two sources) becomes a basis percentage.",
     "catalogueSize": 2067,
-    "catalogueFetchedAt": "2027-01-02T03:49:59.587Z",
+    "catalogueFetchedAt": "2027-01-02T12:42:28.373Z",
     "coverage": {
       "xstocks": {
         "total": 925,
@@ -181,7 +181,7 @@
       "trap": {
         "stale": true,
         "gapPct": 900,
-        "daysStale": 230.05555555555554
+        "daysStale": 230.42532407407407
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -207,7 +207,7 @@
       "mint": "XsEH7wWfJJu2ZT3UCFeVfALnVA6CP5ur7Ee11KmzVpL",
       "decimals": 8,
       "supply": {
-        "raw": "15505681921440"
+        "raw": "15505681921219"
       },
       "scaled": {
         "state": {
@@ -220,7 +220,7 @@
       "trap": {
         "stale": true,
         "gapPct": 900,
-        "daysStale": 411.16319444444446
+        "daysStale": 411.532962962963
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -234,7 +234,7 @@
           "symbol": "Crypto.NFLXX/USD",
           "price": 77.98365991,
           "publishTime": 1789215509,
-          "ageSec": 9646291,
+          "ageSec": 9678239,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -275,7 +275,7 @@
       "trap": {
         "stale": true,
         "gapPct": 700,
-        "daysStale": 42.763888888888886
+        "daysStale": 43.133657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -300,7 +300,7 @@
           "symbol": "Equity.US.SNDK/USD",
           "price": 1757.7899999999997,
           "publishTime": 1783358271,
-          "ageSec": 15503529
+          "ageSec": 15535477
         },
         "redemptionRate": null
       }
@@ -324,7 +324,7 @@
       "trap": {
         "stale": true,
         "gapPct": 400,
-        "daysStale": 230.05555555555554
+        "daysStale": 230.42532407407407
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -363,7 +363,7 @@
       "trap": {
         "stale": true,
         "gapPct": 300,
-        "daysStale": 183.59722222222223
+        "daysStale": 183.96699074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -378,7 +378,7 @@
           "symbol": "Equity.US.CRWD/USD",
           "price": 629.1327699999999,
           "publishTime": 1779201318,
-          "ageSec": 19660482
+          "ageSec": 19692430
         },
         "redemptionRate": null
       }
@@ -402,7 +402,7 @@
       "trap": {
         "stale": true,
         "gapPct": 3.9758675078864325,
-        "daysStale": 3.9305555555555554
+        "daysStale": 4.300324074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -441,7 +441,7 @@
       "trap": {
         "stale": true,
         "gapPct": 3.90625,
-        "daysStale": 108.13888888888889
+        "daysStale": 108.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -474,7 +474,7 @@
       "trap": {
         "stale": true,
         "gapPct": 3.1691648822269824,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -507,7 +507,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.9544175577000065,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -546,7 +546,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.9264214046822667,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -579,7 +579,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.9261155816000084,
-        "daysStale": 113.13888888888889
+        "daysStale": 113.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -612,7 +612,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.9058591178406923,
-        "daysStale": 91.13888888888889
+        "daysStale": 91.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -645,7 +645,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.7835305720000036,
-        "daysStale": 114.13888888888889
+        "daysStale": 114.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -678,7 +678,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.6433691755999966,
-        "daysStale": 114.13888888888889
+        "daysStale": 114.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -711,7 +711,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.6229167155425115,
-        "daysStale": 101.13888888888889
+        "daysStale": 101.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -744,7 +744,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.515649960860933,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -777,7 +777,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.440576496674063,
-        "daysStale": 105.13888888888889
+        "daysStale": 105.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -810,7 +810,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.426504899673354,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -843,7 +843,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.3707215541165505,
-        "daysStale": 86.13888888888889
+        "daysStale": 86.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -876,7 +876,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.243158366980702,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -909,7 +909,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.2222222222222143,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -942,7 +942,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.219870786516842,
-        "daysStale": 87.13888888888889
+        "daysStale": 87.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -975,7 +975,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.0815619059999957,
-        "daysStale": 403.16319444444446
+        "daysStale": 403.532962962963
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1014,7 +1014,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.0715667311411945,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1047,7 +1047,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.057188935601695,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1080,7 +1080,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.0270270270270174,
-        "daysStale": 74.13888888888889
+        "daysStale": 74.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1113,7 +1113,7 @@
       "trap": {
         "stale": true,
         "gapPct": 2.0180505212231914,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1146,7 +1146,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.8976897689769068,
-        "daysStale": 108.13888888888889
+        "daysStale": 108.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1179,7 +1179,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.7976206212822143,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1212,7 +1212,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.767579024034971,
-        "daysStale": 110.16319444444444
+        "daysStale": 110.53296296296297
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1245,7 +1245,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.5701136978884644,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1278,7 +1278,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.5544739495798376,
-        "daysStale": 91.13888888888889
+        "daysStale": 91.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1311,7 +1311,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.5525554484088655,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1344,7 +1344,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.5306666666999869,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1383,7 +1383,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.5215501179977498,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1403,7 +1403,7 @@
       "mint": "Xs2yquAgsHByNzx68WJC55WHjHBvG9JsMB7CWjTLyPy",
       "decimals": 8,
       "supply": {
-        "raw": "590073654739587"
+        "raw": "590073654652558"
       },
       "scaled": {
         "state": {
@@ -1416,7 +1416,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.472895117999995,
-        "daysStale": 420.16319444444446
+        "daysStale": 420.532962962963
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1449,7 +1449,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.4090343970161623,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1482,7 +1482,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.3759097369999918,
-        "daysStale": 281.16319444444446
+        "daysStale": 281.532962962963
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1515,7 +1515,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.375813519000002,
-        "daysStale": 201.16319444444446
+        "daysStale": 201.53296296296296
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1554,7 +1554,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.373936170212775,
-        "daysStale": 86.13888888888889
+        "daysStale": 86.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1587,7 +1587,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.365125348189422,
-        "daysStale": 9.097222222222221
+        "daysStale": 9.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1620,7 +1620,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.3630969056000142,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1659,7 +1659,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.3478442862999929,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1698,7 +1698,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.344391095600006,
-        "daysStale": 21.09722222222222
+        "daysStale": 21.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1737,7 +1737,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.3431431809595828,
-        "daysStale": 22.90972222222222
+        "daysStale": 23.27949074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1776,7 +1776,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.3058103976000046,
-        "daysStale": 81.13888888888889
+        "daysStale": 81.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1815,7 +1815,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.257734279918865,
-        "daysStale": 17.57638888888889
+        "daysStale": 17.94615740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1854,7 +1854,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.2326646138054898,
-        "daysStale": 2.388888888888889
+        "daysStale": 2.7586574074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1893,7 +1893,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.1876804619826764,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1926,7 +1926,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.1661113755354613,
-        "daysStale": 58.09722222222222
+        "daysStale": 58.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1959,7 +1959,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.1322580644999913,
-        "daysStale": 87.13888888888889
+        "daysStale": 87.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -1998,7 +1998,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.1145786892554632,
-        "daysStale": 9.097222222222221
+        "daysStale": 9.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2031,7 +2031,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.1001964637000095,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2070,7 +2070,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0913819397993185,
-        "daysStale": 2.388888888888889
+        "daysStale": 2.7586574074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2109,7 +2109,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0827886710239598,
-        "daysStale": 110.16319444444444
+        "daysStale": 110.53296296296297
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2142,7 +2142,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0714285713999905,
-        "daysStale": 87.13888888888889
+        "daysStale": 87.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2181,7 +2181,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0685005393743285,
-        "daysStale": 81.13888888888889
+        "daysStale": 81.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2220,7 +2220,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0413761041000003,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2259,7 +2259,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0306748466257787,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2292,7 +2292,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0303582894567898,
-        "daysStale": 13.659722222222221
+        "daysStale": 14.02949074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2325,7 +2325,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0213523131999969,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2364,7 +2364,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0071605433999986,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2403,7 +2403,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0036166365000154,
-        "daysStale": 8.097222222222221
+        "daysStale": 8.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2442,7 +2442,7 @@
       "trap": {
         "stale": true,
         "gapPct": 1.0016025641000015,
-        "daysStale": 66.13888888888889
+        "daysStale": 66.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2481,7 +2481,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.986022320899993,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2520,7 +2520,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9742835595776711,
-        "daysStale": 31.34722222222222
+        "daysStale": 31.71699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2559,7 +2559,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9677944046999842,
-        "daysStale": 58.09722222222222
+        "daysStale": 58.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2598,7 +2598,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9552401746724781,
-        "daysStale": 20.163194444444443
+        "daysStale": 20.532962962962962
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2637,7 +2637,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9526970954356839,
-        "daysStale": 14.097222222222221
+        "daysStale": 14.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2676,7 +2676,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9403136799000178,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2715,7 +2715,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9263103269000039,
-        "daysStale": 79.13888888888889
+        "daysStale": 79.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2754,7 +2754,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.9088723250999964,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2793,7 +2793,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8749745485128857,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2826,7 +2826,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8684609994999981,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2865,7 +2865,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8563074352547995,
-        "daysStale": 110.16319444444444
+        "daysStale": 110.53296296296297
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2898,7 +2898,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8509603695599388,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2931,7 +2931,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.837921953599996,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -2970,7 +2970,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8369883040935777,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3003,7 +3003,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8301453710999995,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3042,7 +3042,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8253790006000017,
-        "daysStale": 105.13888888888889
+        "daysStale": 105.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3075,7 +3075,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.820358278900013,
-        "daysStale": 39.09722222222222
+        "daysStale": 39.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3114,7 +3114,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8178167213999998,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3153,7 +3153,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.8112582781000022,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3192,7 +3192,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.80961384414453,
-        "daysStale": 17.57638888888889
+        "daysStale": 17.94615740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3225,7 +3225,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.801017164653528,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3258,7 +3258,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7984501738000027,
-        "daysStale": 21.09722222222222
+        "daysStale": 21.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3297,7 +3297,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7931834403999805,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3336,7 +3336,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.792370441500001,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3375,7 +3375,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7912875654999985,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3414,7 +3414,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7719957519999987,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3453,7 +3453,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7716535432999994,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3492,7 +3492,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7716081179000023,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3531,7 +3531,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7714184144999914,
-        "daysStale": 4.097222222222222
+        "daysStale": 4.466990740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3570,7 +3570,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7712854758000098,
-        "daysStale": 78.13888888888889
+        "daysStale": 78.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3609,7 +3609,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7708038382884919,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3648,7 +3648,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7684630738999942,
-        "daysStale": 114.13888888888889
+        "daysStale": 114.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3681,7 +3681,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7611037028999901,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3720,7 +3720,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7570295601999844,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3759,7 +3759,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7567567568000033,
-        "daysStale": 21.09722222222222
+        "daysStale": 21.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3798,7 +3798,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7557954906319386,
-        "daysStale": 3.0972222222222223
+        "daysStale": 3.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3837,7 +3837,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7551808921671954,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3876,7 +3876,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7464454976303214,
-        "daysStale": 66.13888888888889
+        "daysStale": 66.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3909,7 +3909,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7425990967999896,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3924,7 +3924,7 @@
           "symbol": "Equity.US.PEP/USD",
           "price": 140.80499999999998,
           "publishTime": 1786737620,
-          "ageSec": 12124180
+          "ageSec": 12156128
         },
         "redemptionRate": null
       }
@@ -3948,7 +3948,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7423580785999917,
-        "daysStale": 8.097222222222221
+        "daysStale": 8.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -3987,7 +3987,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7336058128973644,
-        "daysStale": 13.659722222222221
+        "daysStale": 14.02949074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4026,7 +4026,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7295466388999916,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4065,7 +4065,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7289791719999883,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4104,7 +4104,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7276507276507305,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4137,7 +4137,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7201646090535085,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4170,7 +4170,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7184945828,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4209,7 +4209,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7131486787999908,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4248,7 +4248,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7077515648000077,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4287,7 +4287,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7056929854000193,
-        "daysStale": 70.13888888888889
+        "daysStale": 70.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4326,7 +4326,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7055063913000037,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4365,7 +4365,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.7036501120239125,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4404,7 +4404,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6957358127999802,
-        "daysStale": 24.09722222222222
+        "daysStale": 24.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4443,7 +4443,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.694414492100015,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4482,7 +4482,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6932773109243673,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4515,7 +4515,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6920700308959749,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4548,7 +4548,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6909067753000153,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4587,7 +4587,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6820724168000059,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4626,7 +4626,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.672714692099996,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4665,7 +4665,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6691250178999963,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4704,7 +4704,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.667280088299993,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4743,7 +4743,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6615475486999811,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4782,7 +4782,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6534422403999818,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4821,7 +4821,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6471374471000102,
-        "daysStale": 14.097222222222221
+        "daysStale": 14.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4860,7 +4860,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6468305303999999,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4899,7 +4899,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6466512701999827,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4938,7 +4938,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6418653392999962,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -4977,7 +4977,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6378713321999907,
-        "daysStale": 80.13888888888889
+        "daysStale": 80.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5016,7 +5016,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6355382620000016,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5055,7 +5055,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6336206897000096,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5094,7 +5094,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6213846154000002,
-        "daysStale": 140.13888888888889
+        "daysStale": 140.5086574074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5109,7 +5109,7 @@
           "symbol": "Equity.US.NVO/USD",
           "price": 45.926309999999994,
           "publishTime": 1778090329,
-          "ageSec": 20771471
+          "ageSec": 20803419
         },
         "redemptionRate": null
       }
@@ -5133,7 +5133,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6210191082802519,
-        "daysStale": 11.097222222222221
+        "daysStale": 11.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5172,7 +5172,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6198784034000093,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5211,7 +5211,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6160422428999945,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5250,7 +5250,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6155778894472386,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5283,7 +5283,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6148509004999969,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5322,7 +5322,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6131936967999962,
-        "daysStale": 4.097222222222222
+        "daysStale": 4.466990740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5361,7 +5361,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6128255635806434,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5394,7 +5394,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6092397440999875,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5420,7 +5420,7 @@
       "mint": "Xsba6tUnSjDae2VcopDB6FGGDaxRrewFCDa5hKn5vT3",
       "decimals": 8,
       "supply": {
-        "raw": "9026299590545"
+        "raw": "9026299590530"
       },
       "scaled": {
         "state": {
@@ -5433,7 +5433,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6091260128999965,
-        "daysStale": 9.097222222222221
+        "daysStale": 9.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5472,7 +5472,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6059856542171671,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5505,7 +5505,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.6054623900999978,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5544,7 +5544,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5983141641999756,
-        "daysStale": 9.097222222222221
+        "daysStale": 9.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5577,7 +5577,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5968725275748099,
-        "daysStale": 81.13888888888889
+        "daysStale": 81.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5616,7 +5616,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.59518386930002,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5655,7 +5655,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5905817950000003,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5694,7 +5694,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5887439081999846,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5733,7 +5733,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5884550718999959,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5772,7 +5772,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.585774058599986,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5811,7 +5811,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5848849312000137,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5850,7 +5850,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5832329143999893,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5889,7 +5889,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5800214822771155,
-        "daysStale": 10.097222222222221
+        "daysStale": 10.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5928,7 +5928,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5796178343999925,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -5967,7 +5967,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5792304509999902,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6006,7 +6006,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5765048813000107,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6045,7 +6045,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.57622289060002,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6084,7 +6084,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5744949495000151,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6123,7 +6123,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5742659757999924,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6162,7 +6162,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5712914066000163,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6195,7 +6195,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5684367987999872,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6234,7 +6234,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5681818181818121,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6267,7 +6267,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5680281309000001,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6306,7 +6306,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5676207177999881,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6345,7 +6345,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5655296230000051,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6384,7 +6384,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5644841831000003,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6423,7 +6423,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5600511072999748,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6462,7 +6462,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5596895787139733,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6501,7 +6501,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5535279805000126,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6540,7 +6540,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5531261986999825,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6579,7 +6579,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5530864198000085,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6618,7 +6618,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5519230769230665,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6651,7 +6651,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5504863550000128,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6690,7 +6690,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5414012739000107,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6729,7 +6729,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.539623805099998,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6768,7 +6768,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5388836010999931,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6807,7 +6807,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5339144646999916,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6846,7 +6846,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.533769063200018,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6885,7 +6885,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5309167384000002,
-        "daysStale": 450.16319444444446
+        "daysStale": 450.532962962963
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6900,7 +6900,7 @@
           "symbol": "Equity.US.GME/USD",
           "price": 18.645,
           "publishTime": 1786737621,
-          "ageSec": 12124179
+          "ageSec": 12156127
         },
         "redemptionRate": null
       }
@@ -6924,7 +6924,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5308304325999824,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -6963,7 +6963,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5298528580000017,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7002,7 +7002,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5291788764999916,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7041,7 +7041,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5239671800999712,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7080,7 +7080,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5210517486999855,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7119,7 +7119,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5170157068000059,
-        "daysStale": 8.097222222222221
+        "daysStale": 8.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7158,7 +7158,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5162967126000062,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7197,7 +7197,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5107598641999944,
-        "daysStale": 36.74305555555556
+        "daysStale": 37.11282407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7236,7 +7236,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.5073595003999953,
-        "daysStale": 60.09722222222222
+        "daysStale": 60.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7275,7 +7275,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.498127340799992,
-        "daysStale": 72.13888888888889
+        "daysStale": 72.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7314,7 +7314,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.49504950499998923,
-        "daysStale": 92.13888888888889
+        "daysStale": 92.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7353,7 +7353,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.48953974899998975,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7392,7 +7392,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.48773099059999936,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7418,7 +7418,7 @@
       "mint": "XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
       "decimals": 8,
       "supply": {
-        "raw": "5463667441002"
+        "raw": "5463667440519"
       },
       "scaled": {
         "state": {
@@ -7431,7 +7431,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4852381294000008,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7445,7 +7445,7 @@
           "symbol": "Crypto.MCDX/USD",
           "price": 258.95483569,
           "publishTime": 1789215418,
-          "ageSec": 9646382,
+          "ageSec": 9678330,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -7456,7 +7456,7 @@
           "symbol": "Equity.US.MCD/USD",
           "price": 272.83326999999997,
           "publishTime": 1786737620,
-          "ageSec": 12124180
+          "ageSec": 12156128
         },
         "redemptionRate": {
           "feedId": "9da35621c6b18f310a83e9ac6cefa12d72208612b444acf68ba706416dcb47a8",
@@ -7486,7 +7486,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4826498422712877,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7519,7 +7519,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4806520290999927,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7558,7 +7558,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.48057119319999675,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7597,7 +7597,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4794438451000138,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7636,7 +7636,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4792497069167734,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7669,7 +7669,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.47526430452478063,
-        "daysStale": 17.57638888888889
+        "daysStale": 17.94615740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7702,7 +7702,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4716782480999937,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7741,7 +7741,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4708121826999978,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7780,7 +7780,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4693969571230916,
-        "daysStale": 3.9305555555555554
+        "daysStale": 4.300324074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7819,7 +7819,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.46927374299998714,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7858,7 +7858,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4678285938999993,
-        "daysStale": 78.13888888888889
+        "daysStale": 78.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7897,7 +7897,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.46400849292256297,
-        "daysStale": 13.163194444444445
+        "daysStale": 13.532962962962962
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7936,7 +7936,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4633306857000141,
-        "daysStale": 24.743055555555557
+        "daysStale": 25.112824074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -7975,7 +7975,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4610745178954101,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8008,7 +8008,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4605384351999975,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8047,7 +8047,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.46014252069999095,
-        "daysStale": 71.13888888888889
+        "daysStale": 71.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8086,7 +8086,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.45772177480001286,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8125,7 +8125,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.45754849589998425,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8164,7 +8164,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4564645548999824,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8203,7 +8203,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.45402759129999914,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8242,7 +8242,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4534109816999976,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8281,7 +8281,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.45213796670000583,
-        "daysStale": 87.13888888888889
+        "daysStale": 87.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8320,7 +8320,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4508566276000048,
-        "daysStale": 8.097222222222221
+        "daysStale": 8.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8346,7 +8346,7 @@
       "mint": "XszvaiXGPwvk2nwb3o9C1CX4K6zH8sez11E6uyup6fe",
       "decimals": 8,
       "supply": {
-        "raw": "4939088179836"
+        "raw": "4939088179450"
       },
       "scaled": {
         "state": {
@@ -8359,7 +8359,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4484205875999958,
-        "daysStale": 28.09722222222222
+        "daysStale": 28.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8374,7 +8374,7 @@
           "symbol": "Equity.US.UNH/USD",
           "price": 392.83698,
           "publishTime": 1779214452,
-          "ageSec": 19647348
+          "ageSec": 19679296
         },
         "redemptionRate": null
       }
@@ -8398,7 +8398,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.44319735230000656,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8437,7 +8437,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4407394348000082,
-        "daysStale": 73.13888888888889
+        "daysStale": 73.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8463,7 +8463,7 @@
       "mint": "XsaHND8sHyfMfsWPj6kSdd5VwvCayZvjYgKmmcNL5qh",
       "decimals": 8,
       "supply": {
-        "raw": "11974763617344"
+        "raw": "11974763616526"
       },
       "scaled": {
         "state": {
@@ -8476,7 +8476,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.43906442349999075,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8491,7 +8491,7 @@
           "symbol": "Equity.US.XOM/USD",
           "price": 160.01998999999998,
           "publishTime": 1786737619,
-          "ageSec": 12124181
+          "ageSec": 12156129
         },
         "redemptionRate": null
       }
@@ -8515,7 +8515,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4382869794000044,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8554,7 +8554,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.43704474510000146,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8593,7 +8593,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4349710983000188,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8632,7 +8632,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4310344827999968,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8671,7 +8671,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42828008160000763,
-        "daysStale": 79.13888888888889
+        "daysStale": 79.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8710,7 +8710,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42810182710000255,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8749,7 +8749,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42791645439999026,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8788,7 +8788,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42719063070000285,
-        "daysStale": 79.13888888888889
+        "daysStale": 79.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8827,7 +8827,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42525059409999066,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8866,7 +8866,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42368421049998606,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8905,7 +8905,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.42126379139999504,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8944,7 +8944,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4203805549999995,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -8983,7 +8983,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4193800468999864,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9022,7 +9022,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.41874983290000056,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9061,7 +9061,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4173290937999896,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9094,7 +9094,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4145693124999905,
-        "daysStale": 13.163194444444445
+        "daysStale": 13.532962962962962
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9133,7 +9133,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4140261934999945,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9172,7 +9172,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4134210189999932,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9211,7 +9211,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4127115146999927,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9250,7 +9250,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4126750183999883,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9289,7 +9289,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4124944829160482,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9328,7 +9328,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.412239994300001,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9367,7 +9367,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.41113131030001693,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9406,7 +9406,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4108876559999919,
-        "daysStale": 60.09722222222222
+        "daysStale": 60.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9445,7 +9445,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.40590405900000626,
-        "daysStale": 93.13888888888889
+        "daysStale": 93.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9484,7 +9484,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.4050595347999897,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9523,7 +9523,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.40198714729999807,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9562,7 +9562,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.40108564540000113,
-        "daysStale": 74.13888888888889
+        "daysStale": 74.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9601,7 +9601,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.39927922319999976,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9640,7 +9640,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.39890410959999567,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9679,7 +9679,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.39725880720000717,
-        "daysStale": 74.13888888888889
+        "daysStale": 74.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9718,7 +9718,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3948428686543215,
-        "daysStale": 11.097222222222221
+        "daysStale": 11.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9751,7 +9751,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.38898801939999395,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9777,7 +9777,7 @@
       "mint": "XsaBXg8dU5cPM6ehmVctMkVqoiRG2ZjMo1cyBJ3AykQ",
       "decimals": 8,
       "supply": {
-        "raw": "21122190950310"
+        "raw": "21122190939037"
       },
       "scaled": {
         "state": {
@@ -9790,7 +9790,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.38670002079999044,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9805,7 +9805,7 @@
           "symbol": "Equity.US.KO/USD",
           "price": 87.69505,
           "publishTime": 1786737617,
-          "ageSec": 12124183
+          "ageSec": 12156131
         },
         "redemptionRate": null
       }
@@ -9829,7 +9829,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3865546217999949,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9868,7 +9868,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.38595916579999834,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9907,7 +9907,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.38559322030000676,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9946,7 +9946,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3844041734999859,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -9979,7 +9979,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.38242009130002863,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10018,7 +10018,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.38049713193115675,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10057,7 +10057,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.37628339519999443,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10096,7 +10096,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.36910304590001,
-        "daysStale": 10.097222222222221
+        "daysStale": 10.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10135,7 +10135,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.36563071299999805,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10174,7 +10174,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3623358900999962,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10213,7 +10213,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.36162628510001404,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10252,7 +10252,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.36156600339998235,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10291,7 +10291,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.361250368622823,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10324,7 +10324,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3610436893000113,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10363,7 +10363,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.36029411759999075,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10402,7 +10402,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.35960405960002717,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10441,7 +10441,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3590971272000143,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10480,7 +10480,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3572740963999843,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10519,7 +10519,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3572250786999964,
-        "daysStale": 46.09722222222222
+        "daysStale": 46.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10558,7 +10558,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.35340148930000925,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10597,7 +10597,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.35305528610001247,
-        "daysStale": 66.13888888888889
+        "daysStale": 66.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10636,7 +10636,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3526093088999982,
-        "daysStale": 72.13888888888889
+        "daysStale": 72.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10675,7 +10675,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3508108364000062,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10714,7 +10714,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3493184030999963,
-        "daysStale": 15.097222222222221
+        "daysStale": 15.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10753,7 +10753,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.34904283800001323,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10792,7 +10792,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3474938324000032,
-        "daysStale": 88.13888888888889
+        "daysStale": 88.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10831,7 +10831,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.34734308460000474,
-        "daysStale": 39.09722222222222
+        "daysStale": 39.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10870,7 +10870,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3471918307804467,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10903,7 +10903,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3461378305000151,
-        "daysStale": 63.138888888888886
+        "daysStale": 63.508657407407405
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10942,7 +10942,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.346128059000006,
-        "daysStale": 88.13888888888889
+        "daysStale": 88.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -10981,7 +10981,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3453474030423509,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11014,7 +11014,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3449975356999868,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11053,7 +11053,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3419114966999981,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11092,7 +11092,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.34000127819999726,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11131,7 +11131,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.33737496210000106,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11170,7 +11170,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.33629871175522297,
-        "daysStale": 13.163194444444445
+        "daysStale": 13.532962962962962
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11203,7 +11203,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3357582540999937,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11252,7 +11252,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3344036337999956,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11291,7 +11291,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3339977946000161,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11330,7 +11330,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3323082004,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11369,7 +11369,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3291826731999903,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11408,7 +11408,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3261755220000051,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11447,7 +11447,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.32498990709999287,
-        "daysStale": 86.13888888888889
+        "daysStale": 86.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11486,7 +11486,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.32429026759999147,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11525,7 +11525,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.31729102789999075,
-        "daysStale": 58.09722222222222
+        "daysStale": 58.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11564,7 +11564,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.31414552420001574,
-        "daysStale": 36.74305555555556
+        "daysStale": 37.11282407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11603,7 +11603,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3117081009547107,
-        "daysStale": 13.659722222222221
+        "daysStale": 14.02949074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11636,7 +11636,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.311111111099982,
-        "daysStale": 39.09722222222222
+        "daysStale": 39.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11675,7 +11675,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.31073373419998607,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11714,7 +11714,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.30794165319998346,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11753,7 +11753,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3058337793409249,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11792,7 +11792,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3056027164999975,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11831,7 +11831,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3047550859174297,
-        "daysStale": 10.868055555555555
+        "daysStale": 11.237824074074075
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11870,7 +11870,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.30379746835442756,
-        "daysStale": 11.097222222222221
+        "daysStale": 11.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11909,7 +11909,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.30357265780001086,
-        "daysStale": 70.13888888888889
+        "daysStale": 70.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11948,7 +11948,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3032148900000031,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -11987,7 +11987,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.3017599367213686,
-        "daysStale": 2.5347222222222223
+        "daysStale": 2.9044907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12020,7 +12020,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.29856051179999454,
-        "daysStale": 65.13888888888889
+        "daysStale": 65.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12059,7 +12059,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2937820878494035,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12092,7 +12092,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.29295774649999995,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12131,7 +12131,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2914877044619901,
-        "daysStale": 14.163194444444445
+        "daysStale": 14.532962962962962
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12164,7 +12164,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.28996101360001525,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12203,7 +12203,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.287828947400004,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12242,7 +12242,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.28711535660002063,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12281,7 +12281,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2870617182999968,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12320,7 +12320,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.28471001759999837,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12359,7 +12359,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2839933839000164,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12398,7 +12398,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2828158822627769,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12413,7 +12413,7 @@
           "symbol": "Equity.US.IWM/USD",
           "price": 295.10008,
           "publishTime": 1783020135,
-          "ageSec": 15841665
+          "ageSec": 15873613
         },
         "redemptionRate": null
       }
@@ -12437,7 +12437,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.28110944527734993,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12476,7 +12476,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.28011652850001845,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12515,7 +12515,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.279981334599988,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12554,7 +12554,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2774210120999987,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12593,7 +12593,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.27678441629999107,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12632,7 +12632,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2737267219999895,
-        "daysStale": 112.13888888888889
+        "daysStale": 112.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12671,7 +12671,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2736586680999853,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12710,7 +12710,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2732116305999899,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12749,7 +12749,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2700135694572392,
-        "daysStale": 2.5347222222222223
+        "daysStale": 2.9044907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12782,7 +12782,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.26799192734612287,
-        "daysStale": 3.9305555555555554
+        "daysStale": 4.300324074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12821,7 +12821,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2671500811000094,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12860,7 +12860,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2668699962000032,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12899,7 +12899,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.26672763298276614,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12932,7 +12932,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.26416459879998744,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12971,7 +12971,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2630444156964229,
-        "daysStale": 24.09722222222222
+        "daysStale": 24.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -12997,7 +12997,7 @@
       "mint": "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc",
       "decimals": 8,
       "supply": {
-        "raw": "28722992321376"
+        "raw": "28722992321375"
       },
       "scaled": {
         "state": {
@@ -13010,7 +13010,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2617029569892404,
-        "daysStale": 9.868055555555555
+        "daysStale": 10.237824074074075
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13049,7 +13049,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2592369305000064,
-        "daysStale": 88.13888888888889
+        "daysStale": 88.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13088,7 +13088,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2580275229357776,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13121,7 +13121,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.257940894700015,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13160,7 +13160,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2550091074999816,
-        "daysStale": 39.09722222222222
+        "daysStale": 39.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13199,7 +13199,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2546932698034521,
-        "daysStale": 1.6597222222222223
+        "daysStale": 2.0294907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13238,7 +13238,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.25233576109999767,
-        "daysStale": 46.09722222222222
+        "daysStale": 46.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13271,7 +13271,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2522255192999978,
-        "daysStale": 24.09722222222222
+        "daysStale": 24.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13310,7 +13310,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2521989762999999,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13349,7 +13349,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.25185998290000455,
-        "daysStale": 77.13888888888889
+        "daysStale": 77.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13388,7 +13388,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2518290958000158,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13427,7 +13427,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.25147110596992484,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13466,7 +13466,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2512998266897659,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13505,7 +13505,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.25128765410000753,
-        "daysStale": 87.13888888888889
+        "daysStale": 87.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13538,7 +13538,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2509803921568521,
-        "daysStale": 24.09722222222222
+        "daysStale": 24.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13571,7 +13571,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.24944899619998573,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13610,7 +13610,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.24629458589999764,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13649,7 +13649,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.24545662368111731,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13688,7 +13688,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.24537668639998955,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13727,7 +13727,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.24515564160001446,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13766,7 +13766,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2445771656156559,
-        "daysStale": 2.388888888888889
+        "daysStale": 2.7586574074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13805,7 +13805,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2442268693000127,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13844,7 +13844,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2405478832000041,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13883,7 +13883,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.23742817800000982,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13922,7 +13922,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.23721907480001025,
-        "daysStale": 56.09722222222222
+        "daysStale": 56.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -13961,7 +13961,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.236157967899997,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14000,7 +14000,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.23514421410000264,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14039,7 +14039,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.23172231150001554,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14078,7 +14078,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.22961313665459393,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14117,7 +14117,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.22782220569999012,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14156,7 +14156,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2263438356999936,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14195,7 +14195,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.22488755620002632,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14234,7 +14234,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.22231890360000506,
-        "daysStale": 92.13888888888889
+        "daysStale": 92.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14273,7 +14273,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.22023117430001182,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14312,7 +14312,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.22020787010001985,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14351,7 +14351,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21994344309999025,
-        "daysStale": 28.09722222222222
+        "daysStale": 28.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14390,7 +14390,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21943573669997996,
-        "daysStale": 28.09722222222222
+        "daysStale": 28.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14423,7 +14423,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21935483870001438,
-        "daysStale": 59.09722222222222
+        "daysStale": 59.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14462,7 +14462,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21928745000001637,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14501,7 +14501,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21889658249998334,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14540,7 +14540,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21871094450001127,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14579,7 +14579,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21751816749999708,
-        "daysStale": 11.097222222222221
+        "daysStale": 11.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14618,7 +14618,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2154323419000237,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14657,7 +14657,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21532506130002016,
-        "daysStale": 36.74305555555556
+        "daysStale": 37.11282407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14696,7 +14696,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21459462419999298,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14735,7 +14735,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21331892050000523,
-        "daysStale": 14.097222222222221
+        "daysStale": 14.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14750,7 +14750,7 @@
           "symbol": "Equity.US.VOO/USD",
           "price": 683.20853,
           "publishTime": 1783021487,
-          "ageSec": 15840313
+          "ageSec": 15872261
         },
         "redemptionRate": null
       }
@@ -14774,7 +14774,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21267841879999416,
-        "daysStale": 28.09722222222222
+        "daysStale": 28.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14813,7 +14813,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21183234980000076,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14852,7 +14852,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2110859817999966,
-        "daysStale": 78.13888888888889
+        "daysStale": 78.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14891,7 +14891,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.21093994840000185,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14930,7 +14930,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.20744286769998066,
-        "daysStale": 17.09722222222222
+        "daysStale": 17.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -14969,7 +14969,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.2058111379999783,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15002,7 +15002,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.20208845210001325,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15041,7 +15041,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1964661606000062,
-        "daysStale": 16.09722222222222
+        "daysStale": 16.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15080,7 +15080,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19634703199999937,
-        "daysStale": 79.13888888888889
+        "daysStale": 79.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15119,7 +15119,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19634556820002924,
-        "daysStale": 58.09722222222222
+        "daysStale": 58.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15158,7 +15158,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19466073409999396,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15197,7 +15197,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19463613150001446,
-        "daysStale": 45.09722222222222
+        "daysStale": 45.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15236,7 +15236,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19447929739999648,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15275,7 +15275,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19369120089998138,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15314,7 +15314,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19316493313521477,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15347,7 +15347,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19266399939998902,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15386,7 +15386,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19244145610002317,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15425,7 +15425,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19199930997551018,
-        "daysStale": 14.663194444444445
+        "daysStale": 15.032962962962962
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15458,7 +15458,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.19073569480001495,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15497,7 +15497,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18958705070000192,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15536,7 +15536,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18933246779999635,
-        "daysStale": 23.09722222222222
+        "daysStale": 23.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15575,7 +15575,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1875624875000037,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15614,7 +15614,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18699176694110253,
-        "daysStale": 24.09722222222222
+        "daysStale": 24.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15653,7 +15653,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18550908990000448,
-        "daysStale": 10.097222222222221
+        "daysStale": 10.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15692,7 +15692,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18383425740000625,
-        "daysStale": 46.09722222222222
+        "daysStale": 46.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15731,7 +15731,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18256595450001356,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15770,7 +15770,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.18087855299999678,
-        "daysStale": 67.13888888888889
+        "daysStale": 67.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15809,7 +15809,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1776649745999892,
-        "daysStale": 59.09722222222222
+        "daysStale": 59.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15848,7 +15848,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.17760487139999448,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15887,7 +15887,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1753153153153164,
-        "daysStale": 17.59722222222222
+        "daysStale": 17.96699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15926,7 +15926,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.17460863581626462,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15959,7 +15959,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.17194323144105184,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -15992,7 +15992,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16913395480000482,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16031,7 +16031,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1688781664999972,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16070,7 +16070,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16851807269999686,
-        "daysStale": 28.09722222222222
+        "daysStale": 28.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16109,7 +16109,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16608442500001264,
-        "daysStale": 70.13888888888889
+        "daysStale": 70.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16148,7 +16148,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.166010381199988,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16187,7 +16187,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1658876967000067,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16226,7 +16226,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16521903319999254,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16265,7 +16265,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16386863749999758,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16304,7 +16304,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16152958630000214,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16337,7 +16337,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16026456370001885,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16376,7 +16376,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.16000703329999144,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16415,7 +16415,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15948357699999693,
-        "daysStale": 3.0972222222222223
+        "daysStale": 3.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16454,7 +16454,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1593421446000054,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16493,7 +16493,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15830665239997543,
-        "daysStale": 24.743055555555557
+        "daysStale": 25.112824074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16532,7 +16532,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15754165760000216,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16571,7 +16571,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15737183639998875,
-        "daysStale": 56.09722222222222
+        "daysStale": 56.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16610,7 +16610,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1569976077000046,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16649,7 +16649,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15474400919999187,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16688,7 +16688,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15444961999999673,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16737,7 +16737,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15280603589999942,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16776,7 +16776,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.15081873019999747,
-        "daysStale": 79.13888888888889
+        "daysStale": 79.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16815,7 +16815,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1461957770000133,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16854,7 +16854,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.14596440770000552,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16893,7 +16893,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1457087959000125,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16932,7 +16932,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.14548693589999662,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -16971,7 +16971,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.14390329699998095,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17010,7 +17010,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1431153961999998,
-        "daysStale": 92.13888888888889
+        "daysStale": 92.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17049,7 +17049,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.14249240960000353,
-        "daysStale": 9.097222222222221
+        "daysStale": 9.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17088,7 +17088,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1394253983999949,
-        "daysStale": 91.13888888888889
+        "daysStale": 91.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17114,7 +17114,7 @@
       "mint": "Xs151QeqTCiuKtinzfRATnUESM2xTU6V9Wy8Vy538ci",
       "decimals": 8,
       "supply": {
-        "raw": "13294777896503"
+        "raw": "13294777896502"
       },
       "scaled": {
         "state": {
@@ -17127,7 +17127,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13902262880001182,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17166,7 +17166,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13498479569999944,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17192,7 +17192,7 @@
       "mint": "XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX",
       "decimals": 8,
       "supply": {
-        "raw": "10496813469614"
+        "raw": "10496813445690"
       },
       "scaled": {
         "state": {
@@ -17205,7 +17205,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13496232470000535,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17219,7 +17219,7 @@
           "symbol": "Crypto.MSFTX/USD",
           "price": 494.20749499,
           "publishTime": 1789215509,
-          "ageSec": 9646291,
+          "ageSec": 9678239,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -17230,7 +17230,7 @@
           "symbol": "Equity.US.MSFT/USD",
           "price": 495.17691999999994,
           "publishTime": 1786737620,
-          "ageSec": 12124180
+          "ageSec": 12156128
         },
         "redemptionRate": {
           "feedId": "fbc60d2549711c0fc72da0c9f6971170d4592c2fbd1e9780dc52464316225acc",
@@ -17260,7 +17260,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13374731311202037,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17293,7 +17293,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13282732449999557,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17332,7 +17332,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13255902030000488,
-        "daysStale": 11.097222222222221
+        "daysStale": 11.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17371,7 +17371,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13224635609998536,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17410,7 +17410,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.13169240419999007,
-        "daysStale": 78.13888888888889
+        "daysStale": 78.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17449,7 +17449,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1303454475407806,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17482,7 +17482,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1292680963000059,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17508,7 +17508,7 @@
       "mint": "XsgSaSvNSqLTtFuyWPBhK9196Xb9Bbdyjj4fH3cPJGo",
       "decimals": 8,
       "supply": {
-        "raw": "4558005344927"
+        "raw": "4558005344554"
       },
       "scaled": {
         "state": {
@@ -17521,7 +17521,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.12888377449999933,
-        "daysStale": 14.097222222222221
+        "daysStale": 14.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17536,7 +17536,7 @@
           "symbol": "Equity.US.AVGO/USD",
           "price": 406.74501,
           "publishTime": 1779201318,
-          "ageSec": 19660482
+          "ageSec": 19692430
         },
         "redemptionRate": null
       }
@@ -17560,7 +17560,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1287283478000001,
-        "daysStale": 56.09722222222222
+        "daysStale": 56.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17599,7 +17599,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1285093964000117,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17638,7 +17638,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.12767017500157074,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17671,7 +17671,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.12311557788944327,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17704,7 +17704,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.12226412950000487,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17730,7 +17730,7 @@
       "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
       "decimals": 8,
       "supply": {
-        "raw": "8435923879094"
+        "raw": "8435923876466"
       },
       "scaled": {
         "state": {
@@ -17743,7 +17743,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.12197182475290891,
-        "daysStale": 11.868055555555555
+        "daysStale": 12.237824074074075
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17757,7 +17757,7 @@
           "symbol": "Crypto.QQQX/USD",
           "price": 713.68309144,
           "publishTime": 1792231968,
-          "ageSec": 6629832,
+          "ageSec": 6661780,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -17768,7 +17768,7 @@
           "symbol": "Equity.US.QQQ/USD",
           "price": 714.8199999999999,
           "publishTime": 1789171199,
-          "ageSec": 9690601
+          "ageSec": 9722549
         },
         "redemptionRate": {
           "feedId": "5fe0ad9fd9bd888bbdfb609dbe8a6233248fa3dee25755f986f473c43938c7ca",
@@ -17798,7 +17798,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.12100822129998967,
-        "daysStale": 56.09722222222222
+        "daysStale": 56.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17837,7 +17837,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11998121620000468,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17876,7 +17876,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11910203070000236,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17915,7 +17915,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11792949500000205,
-        "daysStale": 10.097222222222221
+        "daysStale": 10.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17930,7 +17930,7 @@
           "symbol": "Equity.US.DHR/USD",
           "price": 174.37508,
           "publishTime": 1778090345,
-          "ageSec": 20771455
+          "ageSec": 20803403
         },
         "redemptionRate": null
       }
@@ -17954,7 +17954,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11736526946106718,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -17987,7 +17987,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11726864570000828,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18026,7 +18026,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11716461628585861,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18059,7 +18059,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11600051519999877,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18098,7 +18098,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11385911499999235,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18137,7 +18137,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11369378469998637,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18176,7 +18176,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11261034629999056,
-        "daysStale": 67.13888888888889
+        "daysStale": 67.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18202,7 +18202,7 @@
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "decimals": 8,
       "supply": {
-        "raw": "78162476626675"
+        "raw": "78162473768102"
       },
       "scaled": {
         "state": {
@@ -18215,7 +18215,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11169975109999175,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18229,7 +18229,7 @@
           "symbol": "Crypto.NVDAX/USD",
           "price": 174.97155969,
           "publishTime": 1794388351,
-          "ageSec": 4473449,
+          "ageSec": 4505397,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -18240,7 +18240,7 @@
           "symbol": "Equity.US.NVDA/USD",
           "price": 211.01502999999997,
           "publishTime": 1787759686,
-          "ageSec": 11102114
+          "ageSec": 11134062
         },
         "redemptionRate": {
           "feedId": "b675c4e9f46d94afa9174a7df09966b77a2950970bb50a77ec8ad4fcfd8266f4",
@@ -18270,7 +18270,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11151877960000611,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18309,7 +18309,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.11092290040000119,
-        "daysStale": 31.09722222222222
+        "daysStale": 31.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18348,7 +18348,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.10971786833855468,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18387,7 +18387,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.10806836979999623,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18426,7 +18426,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.10718939393941085,
-        "daysStale": 17.57638888888889
+        "daysStale": 17.94615740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18465,7 +18465,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1065488936000003,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18504,7 +18504,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1059572690999877,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18543,7 +18543,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.10569852940001123,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18582,7 +18582,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.10530797620000865,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18621,7 +18621,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.10451505016721985,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18654,7 +18654,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.1042092357999902,
-        "daysStale": 88.13888888888889
+        "daysStale": 88.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18693,7 +18693,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.09957467390000474,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18732,7 +18732,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.09885624849998997,
-        "daysStale": 11.097222222222221
+        "daysStale": 11.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18771,7 +18771,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.09790612530000686,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18810,7 +18810,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.09701567010307333,
-        "daysStale": 17.57638888888889
+        "daysStale": 17.94615740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18849,7 +18849,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.09682943969999691,
-        "daysStale": 74.13888888888889
+        "daysStale": 74.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18888,7 +18888,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.09146978880001377,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18927,7 +18927,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.0913584360999975,
-        "daysStale": 8.097222222222221
+        "daysStale": 8.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -18966,7 +18966,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.08955223880000585,
-        "daysStale": 2.0972222222222223
+        "daysStale": 2.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19005,7 +19005,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.08469319169999157,
-        "daysStale": 50.09722222222222
+        "daysStale": 50.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19020,7 +19020,7 @@
           "symbol": "Equity.US.LLY/USD",
           "price": 991.0108499999999,
           "publishTime": 1778090320,
-          "ageSec": 20771480
+          "ageSec": 20803428
         },
         "redemptionRate": null
       }
@@ -19044,7 +19044,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.08369201340001631,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19083,7 +19083,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.08216718836311365,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19116,7 +19116,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07641325540002075,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19155,7 +19155,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07438129840000585,
-        "daysStale": 46.09722222222222
+        "daysStale": 46.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19194,7 +19194,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07411889280000139,
-        "daysStale": 36.74305555555556
+        "daysStale": 37.11282407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19233,7 +19233,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07246376809999511,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19272,7 +19272,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07126302340001445,
-        "daysStale": 43.09722222222222
+        "daysStale": 43.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19311,7 +19311,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07099245780000096,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19350,7 +19350,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.07020403049997626,
-        "daysStale": 44.09722222222222
+        "daysStale": 44.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19389,7 +19389,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.06963441930001313,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19428,7 +19428,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.0671348894999868,
-        "daysStale": 64.13888888888889
+        "daysStale": 64.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19467,7 +19467,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.0611160647999931,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19506,7 +19506,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.060240186199989054,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19545,7 +19545,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.05912162160000012,
-        "daysStale": 24.743055555555557
+        "daysStale": 25.112824074074073
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19584,7 +19584,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.05768913795944908,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19604,7 +19604,7 @@
       "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
       "decimals": 8,
       "supply": {
-        "raw": "16040172390213"
+        "raw": "16040172119420"
       },
       "scaled": {
         "state": {
@@ -19617,7 +19617,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.05396124600001162,
-        "daysStale": 28.09722222222222
+        "daysStale": 28.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19631,7 +19631,7 @@
           "symbol": "Crypto.GOOGLX/USD",
           "price": 340.88923806,
           "publishTime": 1792232052,
-          "ageSec": 6629748,
+          "ageSec": 6661696,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -19642,7 +19642,7 @@
           "symbol": "Equity.US.GOOGL/USD",
           "price": 346.006,
           "publishTime": 1786737620,
-          "ageSec": 12124180
+          "ageSec": 12156128
         },
         "redemptionRate": {
           "feedId": "d54f066daee8cfbee2ecbefc8faa351c7c38b2c2a7cd8b704af20875974e3c68",
@@ -19659,7 +19659,7 @@
       "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
       "decimals": 8,
       "supply": {
-        "raw": "7237601589621"
+        "raw": "7237601589531"
       },
       "scaled": {
         "state": {
@@ -19672,7 +19672,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.05346698870001276,
-        "daysStale": 21.09722222222222
+        "daysStale": 21.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19686,7 +19686,7 @@
           "symbol": "Crypto.METAX/USD",
           "price": 709.79058659,
           "publishTime": 1792231935,
-          "ageSec": 6629865,
+          "ageSec": 6661813,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -19697,7 +19697,7 @@
           "symbol": "Equity.US.META/USD",
           "price": 589.78572,
           "publishTime": 1786737620,
-          "ageSec": 12124180
+          "ageSec": 12156128
         },
         "redemptionRate": {
           "feedId": "dfeda47e0d3ed1db00062c9ae8b82f5d0d9699f772e7fee1bfd4e9b1dd168574",
@@ -19714,7 +19714,7 @@
       "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
       "decimals": 8,
       "supply": {
-        "raw": "15375999036603"
+        "raw": "15375998827323"
       },
       "scaled": {
         "state": {
@@ -19727,7 +19727,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.05315528659999291,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19741,7 +19741,7 @@
           "symbol": "Crypto.AAPLX/USD",
           "price": 359.32790398000003,
           "publishTime": 1794788610,
-          "ageSec": 4073190,
+          "ageSec": 4105138,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -19752,7 +19752,7 @@
           "symbol": "Equity.US.AAPL/USD",
           "price": 305.91999999999996,
           "publishTime": 1786737619,
-          "ageSec": 12124181
+          "ageSec": 12156129
         },
         "redemptionRate": {
           "feedId": "25babb83691a056fd65f879bfd7197eabd840aae741f69c87ccb31e204a979b2",
@@ -19782,7 +19782,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.050450450500028055,
-        "daysStale": 35.09722222222222
+        "daysStale": 35.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19821,7 +19821,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.048929936499986226,
-        "daysStale": 18.09722222222222
+        "daysStale": 18.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19836,7 +19836,7 @@
           "symbol": "Equity.US.TMO/USD",
           "price": 472.72238999999996,
           "publishTime": 1778090334,
-          "ageSec": 20771466
+          "ageSec": 20803414
         },
         "redemptionRate": null
       }
@@ -19860,7 +19860,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.048786315899995714,
-        "daysStale": 57.09722222222222
+        "daysStale": 57.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19899,7 +19899,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.04663557630000259,
-        "daysStale": 66.13888888888889
+        "daysStale": 66.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19938,7 +19938,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.044439018400010966,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -19977,7 +19977,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.04404710620000696,
-        "daysStale": 53.09722222222222
+        "daysStale": 53.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20016,7 +20016,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.04092992799999973,
-        "daysStale": 67.13888888888889
+        "daysStale": 67.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20055,7 +20055,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.04070950860000089,
-        "daysStale": 36.72222222222222
+        "daysStale": 37.09199074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20094,7 +20094,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.03950695320000808,
-        "daysStale": 38.09722222222222
+        "daysStale": 38.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20133,7 +20133,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.039204704599993256,
-        "daysStale": 71.13888888888889
+        "daysStale": 71.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20172,7 +20172,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.03756624399999797,
-        "daysStale": 79.13888888888889
+        "daysStale": 79.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20211,7 +20211,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.03756372419998488,
-        "daysStale": 39.09722222222222
+        "daysStale": 39.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20250,7 +20250,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.03714597610000592,
-        "daysStale": 29.09722222222222
+        "daysStale": 29.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20289,7 +20289,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.036987133800003846,
-        "daysStale": 74.13888888888889
+        "daysStale": 74.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20328,7 +20328,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.03677436301550152,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20361,7 +20361,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.033765857900003304,
-        "daysStale": 93.13888888888889
+        "daysStale": 93.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20400,7 +20400,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.03137747099999366,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20439,7 +20439,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.031138790035578623,
-        "daysStale": 71.13888888888889
+        "daysStale": 71.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20465,7 +20465,7 @@
       "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
       "decimals": 8,
       "supply": {
-        "raw": "46991912812609"
+        "raw": "46991912804303"
       },
       "scaled": {
         "state": {
@@ -20478,7 +20478,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.030211480399988666,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20503,7 +20503,7 @@
           "symbol": "Equity.US.STRC/USD",
           "price": 94.76763999999999,
           "publishTime": 1786737617,
-          "ageSec": 12124183
+          "ageSec": 12156131
         },
         "redemptionRate": {
           "feedId": "a8b410b2a5f5f49a9da69a1e3a99d9c71ca6807d08cc4a6711f8fc6dd7d06202",
@@ -20533,7 +20533,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.02846685640001123,
-        "daysStale": 32.09722222222222
+        "daysStale": 32.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20572,7 +20572,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.024976213130356584,
-        "daysStale": 42.09722222222222
+        "daysStale": 42.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20605,7 +20605,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.022025565400007885,
-        "daysStale": 49.09722222222222
+        "daysStale": 49.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20644,7 +20644,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.01731173490000515,
-        "daysStale": 22.09722222222222
+        "daysStale": 22.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20683,7 +20683,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.01645606819999923,
-        "daysStale": 51.09722222222222
+        "daysStale": 51.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20722,7 +20722,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.015695812077343163,
-        "daysStale": 13.659722222222221
+        "daysStale": 14.02949074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20761,7 +20761,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.01529163330000749,
-        "daysStale": 85.13888888888889
+        "daysStale": 85.50865740740741
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20800,7 +20800,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.013812336400009784,
-        "daysStale": 8.097222222222221
+        "daysStale": 8.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20825,7 +20825,7 @@
           "symbol": "Equity.US.MU/USD",
           "price": 1058.7894,
           "publishTime": 1790576624,
-          "ageSec": 8285176
+          "ageSec": 8317124
         },
         "redemptionRate": null
       }
@@ -20849,7 +20849,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.013802517799987868,
-        "daysStale": 1.0972222222222223
+        "daysStale": 1.4669907407407408
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -20888,7 +20888,7 @@
       "trap": {
         "stale": true,
         "gapPct": 0.007825892857149519,
-        "daysStale": 30.09722222222222
+        "daysStale": 30.46699074074074
       },
       "security": {
         "permanentDelegate": "FKyWvdEc677LgDJj7aZaPuq2GAe2RCcdqmk3R2NcoxPC",
@@ -31716,7 +31716,7 @@
           "symbol": "Equity.US.RKLB/USD",
           "price": 127.85544999999999,
           "publishTime": 1779214452,
-          "ageSec": 19647348
+          "ageSec": 19679296
         },
         "redemptionRate": null
       }
@@ -32964,7 +32964,7 @@
           "symbol": "Equity.US.VRTX/USD",
           "price": 439.65011999999996,
           "publishTime": 1779214452,
-          "ageSec": 19647348
+          "ageSec": 19679296
         },
         "redemptionRate": null
       }
@@ -33092,7 +33092,7 @@
       "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "decimals": 8,
       "supply": {
-        "raw": "55996414642064"
+        "raw": "55996413980640"
       },
       "scaled": {
         "state": {
@@ -33119,7 +33119,7 @@
           "symbol": "Crypto.SPCXX/USD",
           "price": 149.665,
           "publishTime": 1790882784,
-          "ageSec": 7979016,
+          "ageSec": 8010964,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -33130,7 +33130,7 @@
           "symbol": "Equity.US.SPCX/USD",
           "price": 148.96499999999997,
           "publishTime": 1790576624,
-          "ageSec": 8285176
+          "ageSec": 8317124
         },
         "redemptionRate": {
           "feedId": "3bd917356e64e4eb1355adefd2caf09cf0716bbdb58012907bdcad63ab21064e",
@@ -33535,7 +33535,7 @@
           "symbol": "Equity.US.HIMS/USD",
           "price": 22.61115,
           "publishTime": 1779214452,
-          "ageSec": 19647348
+          "ageSec": 19679296
         },
         "redemptionRate": null
       }
@@ -34069,7 +34069,7 @@
           "symbol": "Equity.US.GLXY/USD",
           "price": 9.179989999999998,
           "publishTime": 1798765154,
-          "ageSec": 96646
+          "ageSec": 128594
         },
         "redemptionRate": null
       }
@@ -34158,7 +34158,7 @@
       "mint": "XsXcJ6GZ9kVnjqGsjBnktRcuwMBmvKWh8S93RefZ1rF",
       "decimals": 8,
       "supply": {
-        "raw": "7148076969497"
+        "raw": "7148076969475"
       },
       "scaled": {
         "state": {
@@ -34236,7 +34236,7 @@
       "mint": "Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
       "decimals": 8,
       "supply": {
-        "raw": "3223508431663"
+        "raw": "3223508424620"
       },
       "scaled": {
         "state": {
@@ -34269,7 +34269,7 @@
       "mint": "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4",
       "decimals": 8,
       "supply": {
-        "raw": "14686789631350"
+        "raw": "14686788674911"
       },
       "scaled": {
         "state": {
@@ -34297,7 +34297,7 @@
           "symbol": "Equity.US.PLTR/USD",
           "price": 129.32245999999998,
           "publishTime": 1783022418,
-          "ageSec": 15839382
+          "ageSec": 15871330
         },
         "redemptionRate": null
       }
@@ -34308,7 +34308,7 @@
       "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
       "decimals": 8,
       "supply": {
-        "raw": "41635106772861"
+        "raw": "41635106681161"
       },
       "scaled": {
         "state": {
@@ -34347,7 +34347,7 @@
       "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
       "decimals": 8,
       "supply": {
-        "raw": "19100373247421"
+        "raw": "19100373246871"
       },
       "scaled": {
         "state": {
@@ -34374,7 +34374,7 @@
           "symbol": "Crypto.COINX/USD",
           "price": 176.18741655,
           "publishTime": 1789215509,
-          "ageSec": 9646291,
+          "ageSec": 9678239,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34385,7 +34385,7 @@
           "symbol": "Equity.US.COIN/USD",
           "price": 148.445,
           "publishTime": 1786737621,
-          "ageSec": 12124179
+          "ageSec": 12156127
         },
         "redemptionRate": {
           "feedId": "b663e208031820ed2ea373346501ceb897f230623439482f0e2a13150af08549",
@@ -34402,7 +34402,7 @@
       "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
       "decimals": 8,
       "supply": {
-        "raw": "96212131732596"
+        "raw": "96212131731507"
       },
       "scaled": {
         "state": {
@@ -34429,7 +34429,7 @@
           "symbol": "Crypto.MSTRX/USD",
           "price": 122.70138999,
           "publishTime": 1794388366,
-          "ageSec": 4473434,
+          "ageSec": 4505382,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34440,7 +34440,7 @@
           "symbol": "Equity.US.MSTR/USD",
           "price": 93.04496999999999,
           "publishTime": 1786737621,
-          "ageSec": 12124179
+          "ageSec": 12156127
         },
         "redemptionRate": {
           "feedId": "342df7ea9b8db28630933d55d0c9c1119525eb5be58d499ecc4e88faf061083a",
@@ -34457,7 +34457,7 @@
       "mint": "XsxAd6okt8y1RRK6gNg7iJaqiWNiq5Md5EDf3ZrF2dm",
       "decimals": 8,
       "supply": {
-        "raw": "27909245622136"
+        "raw": "27909245620518"
       },
       "scaled": {
         "state": {
@@ -34496,7 +34496,7 @@
       "mint": "XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg",
       "decimals": 8,
       "supply": {
-        "raw": "59738755759520"
+        "raw": "59738755758756"
       },
       "scaled": {
         "state": {
@@ -34523,7 +34523,7 @@
           "symbol": "Crypto.HOODX/USD",
           "price": 112.30519393,
           "publishTime": 1789215509,
-          "ageSec": 9646291,
+          "ageSec": 9678239,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34534,7 +34534,7 @@
           "symbol": "Equity.US.HOOD/USD",
           "price": 95.53625,
           "publishTime": 1786737620,
-          "ageSec": 12124180
+          "ageSec": 12156128
         },
         "redemptionRate": {
           "feedId": "d88c382daa11f3a377796bc3f9318e7fbffd69c5bbceb5e58548670a7ad23e7f",
@@ -34551,7 +34551,7 @@
       "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
       "decimals": 8,
       "supply": {
-        "raw": "11626483000635"
+        "raw": "11626483000633"
       },
       "scaled": {
         "state": {
@@ -34578,7 +34578,7 @@
           "symbol": "Crypto.GLDX/USD",
           "price": 398.6280297,
           "publishTime": 1789215509,
-          "ageSec": 9646291,
+          "ageSec": 9678239,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34589,7 +34589,7 @@
           "symbol": "Equity.US.GLD/USD",
           "price": 405.46419,
           "publishTime": 1786996199,
-          "ageSec": 11865601
+          "ageSec": 11897549
         },
         "redemptionRate": null
       }
@@ -34600,7 +34600,7 @@
       "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
       "decimals": 8,
       "supply": {
-        "raw": "120149309357144"
+        "raw": "120149309355292"
       },
       "scaled": {
         "state": {
@@ -34627,7 +34627,7 @@
           "symbol": "Crypto.CRCLX/USD",
           "price": 65.64347293,
           "publishTime": 1794388357,
-          "ageSec": 4473443,
+          "ageSec": 4505391,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34638,7 +34638,7 @@
           "symbol": "Equity.US.CRCL/USD",
           "price": 88.77502,
           "publishTime": 1787759686,
-          "ageSec": 11102114
+          "ageSec": 11134062
         },
         "redemptionRate": {
           "feedId": "381f301f3aabddfa8605be298e704bf7c40738a5f7aeb07dd0b023f993ce7638",
@@ -34655,7 +34655,7 @@
       "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
       "decimals": 8,
       "supply": {
-        "raw": "17229358288342"
+        "raw": "17229358109050"
       },
       "scaled": {
         "state": {
@@ -34682,7 +34682,7 @@
           "symbol": "Crypto.AMZNX/USD",
           "price": 249.88,
           "publishTime": 1792232062,
-          "ageSec": 6629738,
+          "ageSec": 6661686,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34693,7 +34693,7 @@
           "symbol": "Equity.US.AMZN/USD",
           "price": 261.21763,
           "publishTime": 1787254500,
-          "ageSec": 11607300
+          "ageSec": 11639248
         },
         "redemptionRate": {
           "feedId": "0ed9040c3fcdadf6ab2f1815f6b252e4c1ca5fd55108390f4acd52a7efac13dd",
@@ -34710,7 +34710,7 @@
       "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
       "decimals": 8,
       "supply": {
-        "raw": "9523010651538"
+        "raw": "9523010649315"
       },
       "scaled": {
         "state": {
@@ -34737,7 +34737,7 @@
           "symbol": "Crypto.SPYX/USD",
           "price": 755.70848675,
           "publishTime": 1794388350,
-          "ageSec": 4473450,
+          "ageSec": 4505398,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34748,7 +34748,7 @@
           "symbol": "Equity.US.SPY/USD",
           "price": 765.47926,
           "publishTime": 1787759686,
-          "ageSec": 11102114
+          "ageSec": 11134062
         },
         "redemptionRate": {
           "feedId": "9e916cc00d292da2367646ffd6537d6b8d0c3f15e2d5891ac44aed31291811a9",
@@ -34765,7 +34765,7 @@
       "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
       "decimals": 8,
       "supply": {
-        "raw": "22963245350435"
+        "raw": "22963245240467"
       },
       "scaled": {
         "state": {
@@ -34792,7 +34792,7 @@
           "symbol": "Crypto.TSLAX/USD",
           "price": 386.96927186,
           "publishTime": 1794388359,
-          "ageSec": 4473441,
+          "ageSec": 4505389,
           "basisPct": null,
           "flagged": null,
           "direction": null,
@@ -34803,7 +34803,7 @@
           "symbol": "Equity.US.TSLA/USD",
           "price": 365.275,
           "publishTime": 1789171199,
-          "ageSec": 9690601
+          "ageSec": 9722549
         },
         "redemptionRate": {
           "feedId": "997362625415627e9e3177f6c0d32f200d4a221ccadb3dddab80d6079d03ea24",
@@ -34861,14 +34861,14 @@
       "mint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
       "meta": {
         "name": "Anthropic PreStocks",
-        "markPrice": 87.98400000000001,
-        "tokenPrice": 94.8630374922717,
-        "issuerSupply": 48474.2713658,
+        "markPrice": 87.173,
+        "tokenPrice": 95.7198601667328,
+        "issuerSupply": 48474.25902217,
         "externalUrl": "https://www.prestocks.com/anthropic"
       },
       "decimals": 9,
       "supply": {
-        "raw": "4847427136580"
+        "raw": "4847425902217"
       },
       "scaled": {
         "state": {
@@ -34881,7 +34881,7 @@
       "trap": {
         "stale": true,
         "gapPct": 900,
-        "daysStale": 57.99166666666667
+        "daysStale": 58.36143518518519
       },
       "security": {
         "permanentDelegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
@@ -34901,14 +34901,14 @@
       "mint": "PreANxuXjsy2pvisWWMNB6YaJNzr7681wJJr2rHsfTh",
       "meta": {
         "name": "SpaceX PreStocks",
-        "markPrice": 127.66600000000001,
-        "tokenPrice": 129.19083704713765,
-        "issuerSupply": 36564.227660035,
+        "markPrice": 126.41,
+        "tokenPrice": 131.96358072151662,
+        "issuerSupply": 36564.227650825,
         "externalUrl": "https://www.prestocks.com/spacex"
       },
       "decimals": 9,
       "supply": {
-        "raw": "7312845532007"
+        "raw": "7312845530165"
       },
       "scaled": {
         "state": {
@@ -34921,7 +34921,7 @@
       "trap": {
         "stale": true,
         "gapPct": 400,
-        "daysStale": 205.97222222222223
+        "daysStale": 206.34199074074073
       },
       "security": {
         "permanentDelegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
@@ -34941,8 +34941,8 @@
       "mint": "Pre9atBqkocK1QngFy7Q7zvyQictEFpXdLi6bZ2qnYy",
       "meta": {
         "name": "Oura PreStocks",
-        "markPrice": 31.812379405,
-        "tokenPrice": 28.375215328712052,
+        "markPrice": 31.649589675,
+        "tokenPrice": 28.390712851844267,
         "issuerSupply": 2999.563720804,
         "externalUrl": "https://www.prestocks.com/oura"
       },
@@ -34961,7 +34961,7 @@
       "trap": {
         "stale": true,
         "gapPct": 100,
-        "daysStale": 57.99166666666667
+        "daysStale": 58.36143518518519
       },
       "security": {
         "permanentDelegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
@@ -34981,14 +34981,14 @@
       "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
       "meta": {
         "name": "OpenAI PreStocks",
-        "markPrice": 963.5944111930096,
-        "tokenPrice": 1080.8564058285765,
-        "issuerSupply": 1951.1914293958628,
+        "markPrice": 958.8472811044652,
+        "tokenPrice": 1070.8507111244462,
+        "issuerSupply": 1951.1892528371618,
         "externalUrl": "https://www.prestocks.com/openai"
       },
       "decimals": 9,
       "supply": {
-        "raw": "1312930402201"
+        "raw": "1312928937624"
       },
       "scaled": {
         "state": {
@@ -35001,7 +35001,7 @@
       "trap": {
         "stale": true,
         "gapPct": 48.61347000000001,
-        "daysStale": 168.47222222222223
+        "daysStale": 168.84199074074073
       },
       "security": {
         "permanentDelegate": "WV9PJN7XTmTLVwbutCLFxp8TyePee6Xq5mRq6Fti5Wc",
@@ -35027,14 +35027,14 @@
       "mint": "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB",
       "meta": {
         "name": "Anduril PreStocks",
-        "markPrice": 138.01788249,
-        "tokenPrice": 130.41230716294055,
-        "issuerSupply": 10786.47349825,
+        "markPrice": 137.70538127,
+        "tokenPrice": 130.34471122086111,
+        "issuerSupply": 10786.473259095,
         "externalUrl": "https://www.prestocks.com/anduril"
       },
       "decimals": 9,
       "supply": {
-        "raw": "10786473498250"
+        "raw": "10786473259095"
       },
       "scaled": {
         "state": {
@@ -35067,7 +35067,7 @@
       "mint": "PrefHVWKEPEPjWTb2PtLoTuhyXXA8sfPqM4pXeCcb9v",
       "meta": {
         "name": "Crusoe PreStocks",
-        "markPrice": 200.27160983,
+        "markPrice": 199.34276893,
         "tokenPrice": 199.81242075680476,
         "issuerSupply": 1424.999823288,
         "externalUrl": "https://www.prestocks.com/crusoe"
@@ -35107,7 +35107,7 @@
       "mint": "PreDc2cmtrna6MC8z6pYMoQJbbJGAuimCK3AxQ81ZpQ",
       "meta": {
         "name": "Databricks PreStocks",
-        "markPrice": 314.18314551,
+        "markPrice": 314.38036802,
         "tokenPrice": 284.5878732365474,
         "issuerSupply": 950,
         "externalUrl": "https://www.prestocks.com/databricks"
@@ -35147,7 +35147,7 @@
       "mint": "Preyed6v4a4aEdqssFTHqVWmTKgrWG8Yi33KSztpJU1",
       "meta": {
         "name": "ElevenLabs PreStocks",
-        "markPrice": 140.13180304,
+        "markPrice": 139.80784392,
         "tokenPrice": 132.08642172287762,
         "issuerSupply": 799.999759162,
         "externalUrl": "https://www.prestocks.com/elevenlabs"
@@ -35187,8 +35187,8 @@
       "mint": "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd",
       "meta": {
         "name": "Figure AI PreStocks",
-        "markPrice": 167.12688845,
-        "tokenPrice": 162.65911705400927,
+        "markPrice": 166.51854713,
+        "tokenPrice": 162.65867071889312,
         "issuerSupply": 3012.587605074,
         "externalUrl": "https://www.prestocks.com/figureai"
       },
@@ -35227,14 +35227,14 @@
       "mint": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
       "meta": {
         "name": "Higgsfield PreStocks",
-        "markPrice": 564.00698653,
-        "tokenPrice": 512.6852790230834,
-        "issuerSupply": 719.9142734980001,
+        "markPrice": 562.02980605,
+        "tokenPrice": 512.6333436668536,
+        "issuerSupply": 719.914243636,
         "externalUrl": "https://www.prestocks.com/higgsfield"
       },
       "decimals": 9,
       "supply": {
-        "raw": "719914273498"
+        "raw": "719914243636"
       },
       "scaled": {
         "state": {
@@ -35267,8 +35267,8 @@
       "mint": "PreLWGkkeqG1s4HEfFZSy9moCrJ7btsHuUtfcCeoRua",
       "meta": {
         "name": "Kalshi PreStocks",
-        "markPrice": 982.42815346,
-        "tokenPrice": 903.6873877797417,
+        "markPrice": 978.42746109,
+        "tokenPrice": 903.6045885896423,
         "issuerSupply": 904.819136317,
         "externalUrl": "https://www.prestocks.com/kalshi"
       },
@@ -35307,14 +35307,14 @@
       "mint": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S",
       "meta": {
         "name": "Neuralink PreStocks",
-        "markPrice": 396.8503562,
-        "tokenPrice": 403.2041471476596,
-        "issuerSupply": 2093.440201259,
+        "markPrice": 394.78308987,
+        "tokenPrice": 402.87843259594507,
+        "issuerSupply": 2093.440200789,
         "externalUrl": "https://www.prestocks.com/neuralink"
       },
       "decimals": 9,
       "supply": {
-        "raw": "2093440201259"
+        "raw": "2093440200789"
       },
       "scaled": {
         "state": {
@@ -35347,14 +35347,14 @@
       "mint": "Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP",
       "meta": {
         "name": "Polymarket PreStocks",
-        "markPrice": 102.89647215,
-        "tokenPrice": 83.54391516793198,
-        "issuerSupply": 4814.340893233,
+        "markPrice": 101.7510391,
+        "tokenPrice": 84.48928369642543,
+        "issuerSupply": 4814.340874383,
         "externalUrl": "https://www.prestocks.com/polymarket"
       },
       "decimals": 9,
       "supply": {
-        "raw": "4814340893233"
+        "raw": "4814340874383"
       },
       "scaled": {
         "state": {
@@ -35387,8 +35387,8 @@
       "mint": "Pre5Ygpr1i66wM2Jgx22KSXfqG1nzbu6MidxjWkDWht",
       "meta": {
         "name": "Ramp PreStocks",
-        "markPrice": 208.14186084,
-        "tokenPrice": 182.7426772252082,
+        "markPrice": 208.39300951,
+        "tokenPrice": 182.74488473748102,
         "issuerSupply": 549.999939372,
         "externalUrl": "https://www.prestocks.com/ramp"
       },
@@ -35427,7 +35427,7 @@
       "mint": "PreZb5ymo1x6fUf3pgXQWd3oBNWYDwmTa6PJ17dQqng",
       "meta": {
         "name": "Zipline PreStocks",
-        "markPrice": 124.54722322,
+        "markPrice": 124.07205517,
         "tokenPrice": 123.21837997325704,
         "issuerSupply": 2379.998946305,
         "externalUrl": "https://www.prestocks.com/zipline"
