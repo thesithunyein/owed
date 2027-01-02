@@ -1,8 +1,8 @@
 {
   "feed": "owed-alerts",
   "version": "1.0.0",
-  "generatedAt": "2027-01-01T22:57:21.000Z",
-  "clock": 1798844241,
+  "generatedAt": "2027-01-02T03:50:00.000Z",
+  "clock": 1798861800,
   "rule": "Two events only. became-stale: a mint's stored field matched the runtime at the previous refresh and does not now. activation-imminent: a scheduled multiplier change is inside the 48h window and has not landed yet. No 'still divergent' event is ever emitted, because 383 mints are divergent at any moment and a channel that repeats that teaches its readers to ignore it.",
   "summary": {
     "current": 546,
@@ -14,7 +14,7 @@
   "mostRecent": {
     "symbol": "ESSx",
     "issuer": "xstocks",
-    "daysAgo": 0.8939930555555555,
+    "daysAgo": 1.0972222222222223,
     "stored": 1.006618479174,
     "effective": 1.0133354438506763,
     "gapPct": 0.667280088299993
